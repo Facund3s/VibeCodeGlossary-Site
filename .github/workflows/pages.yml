@@ -1,0 +1,51 @@
+name: Publicar glossário no GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verificar metadados dos commits
+        shell: bash
+        run: |
+          if git log --format='%ae%n%ce' | grep -Eiv '(@(users\.noreply\.github\.com|noreply\.github\.com)|^(noreply|web-flow)@github\.com)$' > /dev/null; then
+            echo 'O histórico contém um endereço fora do domínio noreply.'
+            exit 1
+          fi
+          echo 'Todos os endereços de autoria e gravação usam noreply.'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - run: npm run build -- --base=/VibeCodeGlossary-Site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4
