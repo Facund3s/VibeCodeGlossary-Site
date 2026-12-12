@@ -25,7 +25,897 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 ## Pendentes
 
-_Nenhum item pendente._
+### 10. Exaggeration
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 32 para 33 termos
+- **Total do glossário:** passaria de 362 para 363 termos
+- **Apelido em português:** exagero
+- **Explicação:** É o princípio de ampliar de propósito o movimento ou a reação do que importa: o coração que explode ao curtir, o check de sucesso que cresce bem grande. O exagero comunica emoção e garante que o feedback seja percebido.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. Temos Micro-interaction e Confetti, mas não o princípio de exagerar o feedback importante.
+- **Não confundir com:** micro-interaction.
+- **Palavras-chave de busca:** feedback exagerado, coração explode, reação grande, exagero na animação.
+- **Ideia de demo no modal:** botão de curtir com coração que explode em tamanho e partículas, comparado com um feedback discreto.
+- **Como pedir num prompt:** "Use exaggeration no feedback principal: a reação deve ser maior que o normal para a pessoa perceber na hora que deu certo."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Exaggeration** — é fazer o feedback importante maior que o normal para ninguém perder. *Busca:* feedback exagerado, coração explode, reação grande, exagero na animação.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "exaggeration",
+  "name": "Exaggeration",
+  "nicknamePt": "exagero",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "basico",
+  "short": "É fazer o feedback importante maior que o normal para ninguém perder.",
+  "long": "É o princípio de ampliar de propósito o movimento ou a reação do que importa: o coração que explode ao curtir, o check de sucesso que cresce bem grande. O exagero comunica emoção e garante que o feedback seja percebido.",
+  "seenWhen": [
+    "coração ao curtir em redes sociais",
+    "confirmação de compra ou envio"
+  ],
+  "keywords": [
+    "feedback exagerado",
+    "coração explode",
+    "reação grande",
+    "exagero na animação"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use exaggeration no feedback principal: a reação deve ser maior que o normal para a pessoa perceber na hora que deu certo.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "micro-interaction",
+      "difference": "É a animaçãozinha de resposta a uma ação, sem necessariamente exagerar."
+    }
+  ],
+  "related": [
+    "micro-interaction",
+    "confetti-animation",
+    "success-state"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (363 termos; Animações e transições: 33)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 33
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 363
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 11. Origin awareness
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 33 para 34 termos
+- **Total do glossário:** passaria de 363 para 364 termos
+- **Apelido em português:** origem do toque
+- **Explicação:** É o cuidado de a animação nascer do ponto exato do clique ou toque: o menu abre a partir do botão, o cartão cresce a partir de onde o dedo tocou. Isso conecta causa e efeito e a pessoa nunca se pergunta de onde aquilo veio.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. É parente do Shared element transition pendente, mas trata da origem do movimento, não da ligação entre telas.
+- **Não confundir com:** zoom-in-scale.
+- **Palavras-chave de busca:** cresce de onde clicou, origem do toque, abre a partir do botão, animação nasce do clique.
+- **Ideia de demo no modal:** grade de botões em cantos diferentes; o painel abre crescendo a partir do botão clicado, com a origem mudando conforme o clique.
+- **Como pedir num prompt:** "Use origin awareness: todo elemento que abrir deve crescer a partir do ponto clicado, com transform-origin no botão que o chamou."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Origin awareness** — é o que abre crescer a partir de onde foi clicado. *Busca:* cresce de onde clicou, origem do toque, abre a partir do botão, animação nasce do clique.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "origin-awareness",
+  "name": "Origin awareness",
+  "nicknamePt": "origem do toque",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "intermediario",
+  "short": "É o que abre crescer a partir de onde foi clicado.",
+  "long": "É o cuidado de a animação nascer do ponto exato do clique ou toque: o menu abre a partir do botão, o cartão cresce a partir de onde o dedo tocou. Isso conecta causa e efeito e a pessoa nunca se pergunta de onde aquilo veio.",
+  "seenWhen": [
+    "menu que abre a partir do botão",
+    "foto que cresce do ponto do toque"
+  ],
+  "keywords": [
+    "cresce de onde clicou",
+    "origem do toque",
+    "abre a partir do botão",
+    "animação nasce do clique"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use origin awareness: todo elemento que abrir deve crescer a partir do ponto clicado, com transform-origin no botão que o chamou.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "zoom-in-scale",
+      "difference": "É só crescer/diminuir de tamanho animado, sem origem no clique."
+    }
+  ],
+  "related": [
+    "zoom-in-scale",
+    "micro-interaction",
+    "easing"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (364 termos; Animações e transições: 34)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 34
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 364
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 12. Stagger
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 34 para 35 termos
+- **Total do glossário:** passaria de 364 para 365 termos
+- **Apelido em português:** entrada em cascata
+- **Explicação:** É animar uma lista ou grade com um pequeno atraso entre cada item: o primeiro entra, depois o segundo, depois o terceiro, em cascata. Guia o olho pela ordem de leitura e parece muito mais refinado que tudo aparecer de uma vez.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. Temos Delay isolado, mas não esse padrão de atraso em sequência entre irmãos.
+- **Não confundir com:** delay.
+- **Palavras-chave de busca:** um depois do outro, entrada em cascata, atraso entre itens, lista entrando em sequência.
+- **Ideia de demo no modal:** grade de cartões entrando em cascata com atraso curto entre eles, com botão de repetir e controle do atraso.
+- **Como pedir num prompt:** "Use stagger na entrada da lista: cada item entra com 40-60 ms de atraso em relação ao anterior, em cascata."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Stagger** — é os elementos entrarem um depois do outro, não todos juntos. *Busca:* um depois do outro, entrada em cascata, atraso entre itens, lista entrando em sequência.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "stagger",
+  "name": "Stagger",
+  "nicknamePt": "entrada em cascata",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "basico",
+  "short": "É os elementos entrarem um depois do outro, não todos juntos.",
+  "long": "É animar uma lista ou grade com um pequeno atraso entre cada item: o primeiro entra, depois o segundo, depois o terceiro, em cascata. Guia o olho pela ordem de leitura e parece muito mais refinado que tudo aparecer de uma vez.",
+  "seenWhen": [
+    "lista de itens ao abrir uma tela",
+    "cards entrando numa página inicial"
+  ],
+  "keywords": [
+    "um depois do outro",
+    "entrada em cascata",
+    "atraso entre itens",
+    "lista entrando em sequência"
+  ],
+  "demoType": "loop",
+  "promptExample": "Use stagger na entrada da lista: cada item entra com 40-60 ms de atraso em relação ao anterior, em cascata.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "delay",
+      "difference": "É só o atraso antes de uma animação começar."
+    }
+  ],
+  "related": [
+    "delay",
+    "easing",
+    "micro-interaction"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (365 termos; Animações e transições: 35)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 35
+- [ ] Demo em `src/Demo.jsx` (loop)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 365
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 13. Squash and stretch
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 35 para 36 termos
+- **Total do glossário:** passaria de 365 para 366 termos
+- **Apelido em português:** comprimir e esticar
+- **Explicação:** É o princípio clássico de animação em que o objeto se deforma conforme o movimento: estica ao acelerar, achata ao bater ou pousar. Em interface, aparece em botões que amassam ao clicar e elementos que pousam com um leve achatamento, parecendo vivos em vez de rígidos.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. Temos Bounce e Spring, mas não esse princípio de deformação.
+- **Não confundir com:** bounce e spring-animation.
+- **Palavras-chave de busca:** achata no impacto, estica em movimento, comprimir e esticar, deforma ao clicar.
+- **Ideia de demo no modal:** bola ou botão que cai, achata no impacto e volta, com controle da intensidade da deformação.
+- **Como pedir num prompt:** "Use squash and stretch no clique/pouso: achate levemente no impacto e estique na saída, mantendo o volume aparente."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Squash and stretch** — é achatar no impacto e esticar em movimento, dando sensação de peso e elasticidade. *Busca:* achata no impacto, estica em movimento, comprimir e esticar, deforma ao clicar.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "squash-and-stretch",
+  "name": "Squash and stretch",
+  "nicknamePt": "comprimir e esticar",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "intermediario",
+  "short": "É achatar no impacto e esticar em movimento, dando sensação de peso e elasticidade.",
+  "long": "É o princípio clássico de animação em que o objeto se deforma conforme o movimento: estica ao acelerar, achata ao bater ou pousar. Em interface, aparece em botões que amassam ao clicar e elementos que pousam com um leve achatamento, parecendo vivos em vez de rígidos.",
+  "seenWhen": [
+    "botão que amassa ao clicar",
+    "ícone que pousa achatando"
+  ],
+  "keywords": [
+    "achata no impacto",
+    "estica em movimento",
+    "comprimir e esticar",
+    "deforma ao clicar"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use squash and stretch no clique/pouso: achate levemente no impacto e estique na saída, mantendo o volume aparente.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "bounce",
+      "difference": "É o efeito quicando, sem necessariamente deformar."
+    },
+    {
+      "id": "spring-animation",
+      "difference": "É a animação elástica tipo mola, que passa um pouco e volta."
+    }
+  ],
+  "related": [
+    "bounce",
+    "spring-animation",
+    "micro-interaction"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (366 termos; Animações e transições: 36)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 36
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 366
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 14. Anticipation
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 36 para 37 termos
+- **Total do glossário:** passaria de 366 para 367 termos
+- **Apelido em português:** antecipação
+- **Explicação:** É o gesto de preparação antes da ação: o botão que encolhe um pouquinho antes de expandir, o elemento que recua antes de saltar. Esse preparo avisa o olho do que vai acontecer e faz o movimento parecer natural, não teletransportado.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. É princípio clássico de animação e não está no glossário.
+- **Não confundir com:** easing.
+- **Palavras-chave de busca:** recuo antes do movimento, preparo antes da ação, antecipação animação, encolhe antes de crescer.
+- **Ideia de demo no modal:** elemento que recua um pouco e depois salta/expande, em loop, comparado com o mesmo movimento sem preparo.
+- **Como pedir num prompt:** "Use anticipation: antes do movimento principal, faça um pequeno recuo ou encolhimento de preparo para o olho acompanhar."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Anticipation** — é um pequeno recuo ou preparo antes do movimento principal. *Busca:* recuo antes do movimento, preparo antes da ação, antecipação animação, encolhe antes de crescer.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "anticipation",
+  "name": "Anticipation",
+  "nicknamePt": "antecipação",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "intermediario",
+  "short": "É um pequeno recuo ou preparo antes do movimento principal.",
+  "long": "É o gesto de preparação antes da ação: o botão que encolhe um pouquinho antes de expandir, o elemento que recua antes de saltar. Esse preparo avisa o olho do que vai acontecer e faz o movimento parecer natural, não teletransportado.",
+  "seenWhen": [
+    "botão que recua antes de abrir",
+    "elemento que se prepara antes de saltar"
+  ],
+  "keywords": [
+    "recuo antes do movimento",
+    "preparo antes da ação",
+    "antecipação animação",
+    "encolhe antes de crescer"
+  ],
+  "demoType": "loop",
+  "promptExample": "Use anticipation: antes do movimento principal, faça um pequeno recuo ou encolhimento de preparo para o olho acompanhar.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "easing",
+      "difference": "É a curva de velocidade da animação."
+    }
+  ],
+  "related": [
+    "easing",
+    "micro-interaction",
+    "spring-animation"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (367 termos; Animações e transições: 37)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 37
+- [ ] Demo em `src/Demo.jsx` (loop)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 367
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 15. Follow-through
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 37 para 38 termos
+- **Total do glossário:** passaria de 367 para 368 termos
+- **Apelido em português:** continuidade
+- **Explicação:** É o princípio de que nem tudo para junto: quando o elemento principal chega, partes ligadas a ele — sombra, ícone, cauda, conteúdo interno — continuam se movendo por um instante e assentam depois. Isso dá peso e vida, em vez de uma parada seca e robótica.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. Não temos esse princípio de continuidade no glossário.
+- **Não confundir com:** spring-animation.
+- **Palavras-chave de busca:** continua mexendo depois, assenta depois, continuidade animação, detalhe segue o movimento.
+- **Ideia de demo no modal:** cartão que desliza e para, com o ícone e a sombra assentando um instante depois, em loop.
+- **Como pedir num prompt:** "Use follow-through: ao parar o elemento principal, deixe os detalhes ligados assentarem um instante depois, com atraso curto."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Follow-through** — é os detalhes seguirem se mexendo um instante depois que o principal para. *Busca:* continua mexendo depois, assenta depois, continuidade animação, detalhe segue o movimento.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "follow-through",
+  "name": "Follow-through",
+  "nicknamePt": "continuidade",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "intermediario",
+  "short": "É os detalhes seguirem se mexendo um instante depois que o principal para.",
+  "long": "É o princípio de que nem tudo para junto: quando o elemento principal chega, partes ligadas a ele — sombra, ícone, cauda, conteúdo interno — continuam se movendo por um instante e assentam depois. Isso dá peso e vida, em vez de uma parada seca e robótica.",
+  "seenWhen": [
+    "conteúdo que assenta depois do cartão parar",
+    "ícone que balança depois do botão"
+  ],
+  "keywords": [
+    "continua mexendo depois",
+    "assenta depois",
+    "continuidade animação",
+    "detalhe segue o movimento"
+  ],
+  "demoType": "loop",
+  "promptExample": "Use follow-through: ao parar o elemento principal, deixe os detalhes ligados assentarem um instante depois, com atraso curto.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "spring-animation",
+      "difference": "É a animação elástica tipo mola, que passa um pouco e volta."
+    }
+  ],
+  "related": [
+    "spring-animation",
+    "easing",
+    "micro-interaction"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (368 termos; Animações e transições: 38)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 38
+- [ ] Demo em `src/Demo.jsx` (loop)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 368
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 16. Arcs
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 38 para 39 termos
+- **Total do glossário:** passaria de 368 para 369 termos
+- **Apelido em português:** arcos
+- **Explicação:** É o princípio de que movimentos naturais seguem trajetórias curvas: o item que voa para o carrinho faz um arco, o elemento que troca de lugar descreve uma curva suave. Linha reta perfeita parece robótica; o arco parece orgânico e fácil de seguir com o olho.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. Não temos esse princípio de trajetória no glossário.
+- **Não confundir com:** easing.
+- **Palavras-chave de busca:** movimento em curva, trajetória curva, arco na animação, voa em curva.
+- **Ideia de demo no modal:** item que voa até um alvo em arco ao clicar, comparado com o mesmo trajeto em linha reta.
+- **Como pedir num prompt:** "Use arcs nos deslocamentos: elementos que viajam pela tela devem seguir uma trajetória curva suave, não uma linha reta."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Arcs** — é o que viaja pela tela ir em curva, não em linha reta. *Busca:* movimento em curva, trajetória curva, arco na animação, voa em curva.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "arcs",
+  "name": "Arcs",
+  "nicknamePt": "arcos",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "basico",
+  "short": "É o que viaja pela tela ir em curva, não em linha reta.",
+  "long": "É o princípio de que movimentos naturais seguem trajetórias curvas: o item que voa para o carrinho faz um arco, o elemento que troca de lugar descreve uma curva suave. Linha reta perfeita parece robótica; o arco parece orgânico e fácil de seguir com o olho.",
+  "seenWhen": [
+    "produto voando para o carrinho",
+    "elemento mudando de lugar na tela"
+  ],
+  "keywords": [
+    "movimento em curva",
+    "trajetória curva",
+    "arco na animação",
+    "voa em curva"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use arcs nos deslocamentos: elementos que viajam pela tela devem seguir uma trajetória curva suave, não uma linha reta.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "easing",
+      "difference": "É a curva de velocidade da animação, não a trajetória."
+    }
+  ],
+  "related": [
+    "easing",
+    "micro-interaction",
+    "spring-animation"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (369 termos; Animações e transições: 39)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 39
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 369
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 17. Von Restorff effect
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Design, web e mobile (`design-web-e-mobile`) — passaria de 57 para 58 termos
+- **Total do glossário:** passaria de 369 para 370 termos
+- **Apelido em português:** efeito Von Restorff
+- **Explicação:** É o princípio de que, numa lista de itens parecidos, o item diferente — outra cor, outro tamanho, outro formato — é o que chama atenção e fica na memória. É por isso que o plano recomendado, o botão principal e o aviso importante destoam do resto de propósito.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. Temos hierarquia visual e ponto focal, mas não esse efeito nomeado.
+- **Não confundir com:** focal-point e visual-hierarchy.
+- **Palavras-chave de busca:** o diferente chama atenção, efeito von restorff, destaque que destoa, item diferente na lista.
+- **Ideia de demo no modal:** lista de itens iguais com um destacado por cor/tamanho, mostrando como o olho vai direto nele.
+- **Como pedir num prompt:** "Aplique o efeito Von Restorff: faça o item mais importante destoar dos demais em cor ou tamanho para ser notado e lembrado."
+
+**Linha para o `levantamento-completo.md`** (na seção Design, web e mobile):
+
+```markdown
+- **Von Restorff effect** — é o que é diferente ser o que a pessoa nota e lembra. *Busca:* o diferente chama atenção, efeito von restorff, destaque que destoa, item diferente na lista.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "von-restorff-effect",
+  "name": "Von Restorff effect",
+  "nicknamePt": "efeito Von Restorff",
+  "category": "design-web-e-mobile",
+  "difficulty": "basico",
+  "short": "É o que é diferente ser o que a pessoa nota e lembra.",
+  "long": "É o princípio de que, numa lista de itens parecidos, o item diferente — outra cor, outro tamanho, outro formato — é o que chama atenção e fica na memória. É por isso que o plano recomendado, o botão principal e o aviso importante destoam do resto de propósito.",
+  "seenWhen": [
+    "plano recomendado destacado entre os outros",
+    "botão principal de outra cor"
+  ],
+  "keywords": [
+    "o diferente chama atenção",
+    "efeito von restorff",
+    "destaque que destoa",
+    "item diferente na lista"
+  ],
+  "demoType": "comparison",
+  "promptExample": "Aplique o efeito Von Restorff: faça o item mais importante destoar dos demais em cor ou tamanho para ser notado e lembrado.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "focal-point",
+      "difference": "É o ponto da tela que chama o olho primeiro."
+    },
+    {
+      "id": "visual-hierarchy",
+      "difference": "É a ordem de importância visual dos elementos."
+    }
+  ],
+  "related": [
+    "focal-point",
+    "visual-hierarchy",
+    "gestalt-principles"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (370 termos; Design, web e mobile: 58)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 58
+- [ ] Demo em `src/Demo.jsx` (comparison)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 370
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 18. Animation timing
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 39 para 40 termos
+- **Total do glossário:** passaria de 370 para 371 termos
+- **Apelido em português:** tempo da animação
+- **Explicação:** É o cuidado com a duração das animações de interface: abaixo de uns 300 milissegundos a animação parece rápida e responsiva; acima disso, começa a parecer lenta e a pessoa sente que está esperando a tela, não usando. Entradas simples pedem menos ainda, saídas podem ser mais rápidas que entradas.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti como 'tempo'. Temos Duration genérico e o Doherty pendente; falta a regra dos 300 ms para animação.
+- **Não confundir com:** duration.
+- **Palavras-chave de busca:** animação abaixo de 300ms, tempo de animação interface, animação rápida, duração certa da animação.
+- **Ideia de demo no modal:** o mesmo menu abrindo em 150 ms, 300 ms e 600 ms para sentir onde vira lentidão.
+- **Como pedir num prompt:** "Respeite o timing de interface: animações abaixo de 300 ms, saídas mais rápidas que entradas."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Animation timing** — é a regra de animação de interface ficar abaixo de 300 ms para parecer ágil. *Busca:* animação abaixo de 300ms, tempo de animação interface, animação rápida, duração certa da animação.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "animation-timing",
+  "name": "Animation timing",
+  "nicknamePt": "tempo da animação",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "basico",
+  "short": "É a regra de animação de interface ficar abaixo de 300 ms para parecer ágil.",
+  "long": "É o cuidado com a duração das animações de interface: abaixo de uns 300 milissegundos a animação parece rápida e responsiva; acima disso, começa a parecer lenta e a pessoa sente que está esperando a tela, não usando. Entradas simples pedem menos ainda, saídas podem ser mais rápidas que entradas.",
+  "seenWhen": [
+    "menu que abre rapidinho",
+    "troca de aba sem espera"
+  ],
+  "keywords": [
+    "animação abaixo de 300ms",
+    "tempo de animação interface",
+    "animação rápida",
+    "duração certa da animação"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Respeite o timing de interface: animações abaixo de 300 ms, saídas mais rápidas que entradas.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "duration",
+      "difference": "É só quanto tempo a animação dura, sem a regra dos 300 ms."
+    }
+  ],
+  "related": [
+    "duration",
+    "easing",
+    "micro-interaction"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (371 termos; Animações e transições: 40)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 40
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 371
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 19. Interruptible motion
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 40 para 41 termos
+- **Total do glossário:** passaria de 371 para 372 termos
+- **Apelido em português:** movimento interrompível
+- **Explicação:** É o comportamento em que a animação responde ao usuário a qualquer momento: fechar o menu enquanto ele ainda está abrindo, arrastar de volta no meio do gesto, tocar de novo sem travar. Interface que ignora o toque até a animação terminar parece travada e desobediente.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. Não temos esse comportamento no glossário.
+- **Não confundir com:** micro-interaction.
+- **Palavras-chave de busca:** cancelar no meio da animação, movimento interrompível, reverter animação, não espera animação acabar.
+- **Ideia de demo no modal:** painel que abre e fecha respondendo ao clique a qualquer momento, mesmo no meio da animação.
+- **Como pedir num prompt:** "Use interruptible motion: toda animação deve poder ser cancelada ou revertida no meio, respondendo ao toque imediatamente."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Interruptible motion** — é dar para cancelar ou reverter a animação no meio, sem esperar ela acabar. *Busca:* cancelar no meio da animação, movimento interrompível, reverter animação, não espera animação acabar.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "interruptible-motion",
+  "name": "Interruptible motion",
+  "nicknamePt": "movimento interrompível",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "intermediario",
+  "short": "É dar para cancelar ou reverter a animação no meio, sem esperar ela acabar.",
+  "long": "É o comportamento em que a animação responde ao usuário a qualquer momento: fechar o menu enquanto ele ainda está abrindo, arrastar de volta no meio do gesto, tocar de novo sem travar. Interface que ignora o toque até a animação terminar parece travada e desobediente.",
+  "seenWhen": [
+    "fechar menu enquanto ele abre",
+    "arrastar e soltar no meio do gesto"
+  ],
+  "keywords": [
+    "cancelar no meio da animação",
+    "movimento interrompível",
+    "reverter animação",
+    "não espera animação acabar"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use interruptible motion: toda animação deve poder ser cancelada ou revertida no meio, respondendo ao toque imediatamente.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "micro-interaction",
+      "difference": "É a animaçãozinha de resposta a uma ação."
+    }
+  ],
+  "related": [
+    "micro-interaction",
+    "easing",
+    "spring-animation"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (372 termos; Animações e transições: 41)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 41
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 372
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 20. Secondary action
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 41 para 42 termos
+- **Total do glossário:** passaria de 372 para 373 termos
+- **Apelido em português:** ação secundária
+- **Explicação:** É o movimento de apoio que acompanha a ação principal sem roubar a cena: o ícone que gira enquanto o menu abre, a sombra que cresce enquanto o cartão levanta, o brilho que passa no botão ao confirmar. Reforça a leitura do que aconteceu sem virar distração.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. Não temos esse princípio no glossário.
+- **Não confundir com:** micro-interaction.
+- **Palavras-chave de busca:** detalhe reforça ação, ação secundária animação, movimento de apoio, sombra acompanha.
+- **Ideia de demo no modal:** cartão levantando com sombra e ícone se movendo junto como apoio, em loop, comparado sem a ação secundária.
+- **Como pedir num prompt:** "Use secondary action: um detalhe ligado à ação principal se move junto para reforçar, sem competir com ela."
+
+**Linha para o `levantamento-completo.md`** (na seção Animações e transições):
+
+```markdown
+- **Secondary action** — é um detalhe que se move junto para reforçar a ação principal. *Busca:* detalhe reforça ação, ação secundária animação, movimento de apoio, sombra acompanha.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "secondary-action",
+  "name": "Secondary action",
+  "nicknamePt": "ação secundária",
+  "category": "animacoes-e-transicoes",
+  "difficulty": "intermediario",
+  "short": "É um detalhe que se move junto para reforçar a ação principal.",
+  "long": "É o movimento de apoio que acompanha a ação principal sem roubar a cena: o ícone que gira enquanto o menu abre, a sombra que cresce enquanto o cartão levanta, o brilho que passa no botão ao confirmar. Reforça a leitura do que aconteceu sem virar distração.",
+  "seenWhen": [
+    "sombra crescendo ao levantar o cartão",
+    "ícone girando ao abrir o menu"
+  ],
+  "keywords": [
+    "detalhe reforça ação",
+    "ação secundária animação",
+    "movimento de apoio",
+    "sombra acompanha"
+  ],
+  "demoType": "loop",
+  "promptExample": "Use secondary action: um detalhe ligado à ação principal se move junto para reforçar, sem competir com ela.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "micro-interaction",
+      "difference": "É a animaçãozinha de resposta a uma ação."
+    }
+  ],
+  "related": [
+    "micro-interaction",
+    "shadow-elevation",
+    "easing"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (373 termos; Animações e transições: 42)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 42
+- [ ] Demo em `src/Demo.jsx` (loop)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 373
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 21. Solid drawing
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Efeitos e estilos visuais (`efeitos-e-estilos-visuais`) — passaria de 20 para 21 termos
+- **Total do glossário:** passaria de 373 para 374 termos
+- **Apelido em português:** volume
+- **Explicação:** É o princípio de fazer elementos planos parecerem ter volume e peso: sombra consistente, luz vindo de um lado só, camadas com profundidade e resposta ao toque que mostra o que está acima do quê. Sem isso, a tela parece papel colado; com isso, parece objeto de verdade.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti como 'volume'. Temos sombra e elevação isoladas, mas não o princípio.
+- **Não confundir com:** shadow-elevation.
+- **Palavras-chave de busca:** dar profundidade, volume no desenho, parecer objeto de verdade, luz e sombra consistente.
+- **Ideia de demo no modal:** o mesmo cartão chapado versus com luz, sombra e camadas dando volume, lado a lado.
+- **Como pedir num prompt:** "Use solid drawing: dê volume com luz consistente, sombra e camadas para os elementos parecerem objetos com peso."
+
+**Linha para o `levantamento-completo.md`** (na seção Efeitos e estilos visuais):
+
+```markdown
+- **Solid drawing** — é dar profundidade ao que é chapado, com luz, sombra ou interação. *Busca:* dar profundidade, volume no desenho, parecer objeto de verdade, luz e sombra consistente.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "solid-drawing",
+  "name": "Solid drawing",
+  "nicknamePt": "volume",
+  "category": "efeitos-e-estilos-visuais",
+  "difficulty": "intermediario",
+  "short": "É dar profundidade ao que é chapado, com luz, sombra ou interação.",
+  "long": "É o princípio de fazer elementos planos parecerem ter volume e peso: sombra consistente, luz vindo de um lado só, camadas com profundidade e resposta ao toque que mostra o que está acima do quê. Sem isso, a tela parece papel colado; com isso, parece objeto de verdade.",
+  "seenWhen": [
+    "cartões com sombra e camadas",
+    "botão que parece apertável"
+  ],
+  "keywords": [
+    "dar profundidade",
+    "volume no desenho",
+    "parecer objeto de verdade",
+    "luz e sombra consistente"
+  ],
+  "demoType": "comparison",
+  "promptExample": "Use solid drawing: dê volume com luz consistente, sombra e camadas para os elementos parecerem objetos com peso.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "shadow-elevation",
+      "difference": "É a sombra que mostra a altura do elemento sobre a tela."
+    }
+  ],
+  "related": [
+    "shadow-elevation",
+    "inner-shadow",
+    "tilt-3d"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (374 termos; Efeitos e estilos visuais: 21)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 21
+- [ ] Demo em `src/Demo.jsx` (comparison)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 374
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 22. Peak-end rule
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (vídeo do Tales Cavalcanti, 19 termos de design/animação)
+- **Aprovado em:** 2026-12-12
+- **Categoria:** Design, web e mobile (`design-web-e-mobile`) — passaria de 58 para 59 termos
+- **Total do glossário:** passaria de 374 para 375 termos
+- **Apelido em português:** regra do pico e fim
+- **Explicação:** É o princípio de que a memória de uma experiência é dominada pelo momento mais intenso e por como ela termina, não pela média. Por isso vale caprichar no auge — a confirmação, a conquista — e no fechamento — a tela final, o obrigado — mesmo que o meio seja simples.
+- **Por que vale adicionar:** Apareceu no vídeo do Tales Cavalcanti. Não temos esse princípio de memória da experiência no glossário.
+- **Não confundir com:** success-state.
+- **Palavras-chave de busca:** lembra do melhor momento e do fim, regra do pico e fim, final caprichado, momento marcante.
+- **Ideia de demo no modal:** fluxo com final sem graça versus fluxo com confirmação comemorada, mostrando o que fica na memória.
+- **Como pedir num prompt:** "Aplique a peak-end rule: capriche no momento mais importante e no fechamento da experiência, que é o que a pessoa lembra."
+
+**Linha para o `levantamento-completo.md`** (na seção Design, web e mobile):
+
+```markdown
+- **Peak-end rule** — é a pessoa lembrar do melhor momento e do final da experiência. *Busca:* lembra do melhor momento e do fim, regra do pico e fim, final caprichado, momento marcante.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "peak-end-rule",
+  "name": "Peak-end rule",
+  "nicknamePt": "regra do pico e fim",
+  "category": "design-web-e-mobile",
+  "difficulty": "intermediario",
+  "short": "É a pessoa lembrar do melhor momento e do final da experiência.",
+  "long": "É o princípio de que a memória de uma experiência é dominada pelo momento mais intenso e por como ela termina, não pela média. Por isso vale caprichar no auge — a confirmação, a conquista — e no fechamento — a tela final, o obrigado — mesmo que o meio seja simples.",
+  "seenWhen": [
+    "tela de sucesso caprichada no fim da compra",
+    "confirmação comemorada ao concluir"
+  ],
+  "keywords": [
+    "lembra do melhor momento e do fim",
+    "regra do pico e fim",
+    "final caprichado",
+    "momento marcante"
+  ],
+  "demoType": "comparison",
+  "promptExample": "Aplique a peak-end rule: capriche no momento mais importante e no fechamento da experiência, que é o que a pessoa lembra.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "success-state",
+      "difference": "É a confirmação visual de que deu certo."
+    }
+  ],
+  "related": [
+    "success-state",
+    "confetti-animation",
+    "usability"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (375 termos; Design, web e mobile: 59)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 59
+- [ ] Demo em `src/Demo.jsx` (comparison)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 375
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
 
 ## Adicionados
 
