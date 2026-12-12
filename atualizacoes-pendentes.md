@@ -13,6 +13,16 @@ Este arquivo guarda termos e melhorias aprovados, mas que ainda **não** foram a
    - rodar `npm test` e `npm run build`.
 3. Depois de adicionar, mude o status do item para **Adicionado** (com a data) ou remova o item da lista de pendentes.
 
+## Instrução para a próxima sessão de código
+
+Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabalhando no repositório) deve confirmar que **todos os termos do glossário têm algum exemplo no modal, de preferência visual e testável na prática**:
+
+1. Cruze o `terms.json` com `src/Demo.jsx` e `src/Reference.jsx` e monte a conta: quantos termos têm demo ao vivo (`interactive`, `loop`, `scroll`, `playground` ou `comparison`), quantos têm só referência visual (`reference`) e quantos estão sem exemplo nenhum.
+2. Liste nominalmente qualquer termo sem exemplo ou com exemplo quebrado, e corrija: todo termo precisa abrir o modal com algo para ver — idealmente algo para clicar, rolar, arrastar ou comparar, não só texto.
+3. Para os termos que hoje têm só referência visual, avalie quais conseguem virar demo ao vivo testável e implemente os viáveis, começando pelos mais usados. Os que continuarem como referência devem ter um motivo claro (ex.: conceito abstrato ou comportamento que depende do sistema operacional).
+4. Teste na prática os exemplos alterados ou criados, incluindo no celular: o modal abre, a demo responde ao clique/toque/rolagem, dá para repetir/pausar animações em loop e fechar com X, clique fora e Esc.
+5. Ao final, reporte a cobertura final por tipo de demo, o que foi corrigido/criado e o que restou como referência visual com o motivo. Rode `npm test` e `npm run build` antes de entregar.
+
 ## Pendentes
 
 ### 1. Floating label
