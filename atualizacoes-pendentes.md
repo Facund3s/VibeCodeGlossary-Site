@@ -603,6 +603,79 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 - [ ] `npm test` e `npm run build` passando
 - [ ] Status deste item mudado para Adicionado
 
+### 9. Segmented control
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-12 (relatório diário das 12h)
+- **Categoria:** Navegação (`navegacao`) — passaria de 16 para 17 termos
+- **Total do glossário:** passaria de 361 para 362 termos
+- **Apelido em português:** controle segmentado
+- **Explicação:** é aquela barrinha arredondada dividida em 2 a 5 opções coladas — tipo "Dia | Semana | Mês" ou "Lista | Grade" — em que a opção escolhida fica destacada com um fundo que desliza de um segmento para o outro quando você toca.
+- **Por que vale adicionar:** aparece em apps de banco, música, fotos e configurações o tempo todo, e é fácil confundir com Tabs e com o Pricing toggle, que já estão no glossário. Saber o nome ajuda a pedir o componente certo — e a animação do fundo deslizando — sem descrever tudo.
+- **Não confundir com:** Tabs (abas que trocam o conteúdo da tela, geralmente com sublinhado) e Pricing toggle (a chavinha específica de mensal/anual nos planos). O segmented control é o componente genérico de escolha única entre poucas opções lado a lado.
+- **Palavras-chave de busca:** barrinha de opções, dia semana mês, fundo que desliza, opções coladas, seletor segmentado, lista ou grade.
+- **Ideia de demo no modal:** controle clicável (`interactive`) com "Dia / Semana / Mês" — ao clicar, o fundo destacado desliza suavemente para o segmento escolhido e o conteúdo abaixo muda junto. Mostrar também a variação só com ícones (lista/grade).
+- **Como pedir num prompt:** "Use um segmented control para alternar entre Dia, Semana e Mês: opções coladas numa barrinha arredondada, com o fundo da opção ativa deslizando ao trocar."
+
+**Linha para o `levantamento-completo.md`** (na seção Navegação):
+
+```markdown
+- **Segmented control** — é a barrinha arredondada de opções coladas (Dia | Semana | Mês) em que o fundo da opção ativa desliza ao trocar. *Busca:* barrinha de opções, dia semana mês, fundo que desliza, opções coladas, seletor segmentado, lista ou grade.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "segmented-control",
+  "name": "Segmented control",
+  "nicknamePt": "controle segmentado",
+  "category": "navegacao",
+  "difficulty": "basico",
+  "short": "É a barrinha arredondada de opções coladas em que o fundo da opção ativa desliza ao trocar.",
+  "long": "É aquela barrinha arredondada dividida em 2 a 5 opções coladas, tipo Dia, Semana e Mês ou Lista e Grade, em que a opção escolhida fica destacada com um fundo que desliza de um segmento para o outro quando você toca.",
+  "seenWhen": [
+    "apps de banco e de música",
+    "telas de configurações e filtros"
+  ],
+  "keywords": [
+    "barrinha de opções",
+    "dia semana mês",
+    "fundo que desliza",
+    "opções coladas",
+    "seletor segmentado",
+    "lista ou grade"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use um segmented control para alternar entre Dia, Semana e Mês: opções coladas numa barrinha arredondada, com o fundo da opção ativa deslizando ao trocar.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "tabs",
+      "difference": "São as abas que trocam o conteúdo da tela, geralmente com sublinhado na ativa."
+    },
+    {
+      "id": "pricing-toggle",
+      "difference": "É a chavinha específica de mensal/anual nos planos."
+    }
+  ],
+  "related": [
+    "tabs",
+    "toggle-button",
+    "pill-button"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (362 termos; Navegação: 17)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 17
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 362
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
 ## Adicionados
 
 _Nenhum ainda._
