@@ -9,7 +9,7 @@
     {
       "id": "navegacao",
       "name": "Navegação",
-      "termCount": 16,
+      "termCount": 17,
       "color": 275
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": "formularios-e-inputs",
       "name": "Formulários e inputs",
-      "termCount": 28,
+      "termCount": 29,
       "color": 22
     },
     {
@@ -69,13 +69,13 @@
     {
       "id": "animacoes-e-transicoes",
       "name": "Animações e transições",
-      "termCount": 30,
+      "termCount": 32,
       "color": 202
     },
     {
       "id": "interacoes-e-gestos",
       "name": "Interações e gestos",
-      "termCount": 14,
+      "termCount": 15,
       "color": 175
     },
     {
@@ -93,7 +93,7 @@
     {
       "id": "design-web-e-mobile",
       "name": "Design, web e mobile",
-      "termCount": 53,
+      "termCount": 57,
       "color": 193
     }
   ],
@@ -128,7 +128,8 @@
         "sticky-header",
         "announcement-bar",
         "hero-section"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "hero-section",
@@ -160,7 +161,8 @@
         "above-the-fold",
         "section",
         "split-screen-layout"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "footer",
@@ -192,7 +194,8 @@
         "section",
         "hero-section",
         "sidebar"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "sidebar",
@@ -223,7 +226,8 @@
         "split-screen-layout",
         "two-column-layout",
         "container"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "container",
@@ -242,7 +246,7 @@
         "conteúdo centralizado",
         "margem lateral"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Container na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a largura máxima que centraliza e limita o conteúdo.",
       "variations": [],
       "notConfuseWith": [
@@ -274,7 +278,7 @@
         "colunas",
         "quadradinhos organizados"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Grid layout na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a grade de linhas e colunas que organiza os elementos.",
       "variations": [],
       "notConfuseWith": [
@@ -306,7 +310,7 @@
         "mosaico de cards",
         "grade irregular"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Bento grid na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a grade de blocos de tamanhos diferentes, estilo caixa de marmita japonesa.",
       "variations": [],
       "notConfuseWith": [
@@ -351,7 +355,8 @@
         "bento-grid",
         "grid-layout",
         "split-screen-layout"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "section",
@@ -383,7 +388,8 @@
         "full-bleed-section",
         "footer",
         "hero-section"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "split-screen-layout",
@@ -402,7 +408,7 @@
         "metade metade",
         "lado a lado"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Split-screen layout na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a tela dividida em duas metades, ex.: texto de um lado e imagem do outro.",
       "variations": [],
       "notConfuseWith": [
@@ -433,7 +439,7 @@
         "duas colunas",
         "texto e imagem lado a lado"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Two-column layout na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o layout em duas colunas de conteúdo.",
       "variations": [],
       "notConfuseWith": [
@@ -465,7 +471,7 @@
         "imagem de ponta a ponta",
         "sem margem"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Full-bleed section na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a seção/imagem que ocupa toda a largura, sem margens laterais.",
       "variations": [],
       "notConfuseWith": [
@@ -510,7 +516,8 @@
         "hero-section",
         "split-screen-layout",
         "full-bleed-section"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "sticky-header",
@@ -528,7 +535,7 @@
         "menu fixo no topo",
         "cabeçalho grudado"
       ],
-      "demoType": "reference",
+      "demoType": "scroll",
       "promptExample": "Inclua Sticky header na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o topo que fica fixo ao rolar a página.",
       "variations": [],
       "notConfuseWith": [
@@ -560,7 +567,7 @@
         "barrinha no topo",
         "promoção"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Announcement bar na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a faixinha de aviso acima do topo, ex.: frete grátis.",
       "variations": [],
       "notConfuseWith": [
@@ -601,7 +608,8 @@
         "announcement-bar",
         "overflow",
         "sticky-header"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "overflow",
@@ -633,7 +641,8 @@
         "container",
         "sidebar",
         "z-index-layering"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "video-background-hero",
@@ -664,7 +673,8 @@
         "hero-section",
         "overflow",
         "z-index-layering"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "navbar",
@@ -683,7 +693,7 @@
         "barra de menu",
         "links do topo"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Navbar na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a barra de navegação com os links principais.",
       "variations": [],
       "notConfuseWith": [
@@ -714,7 +724,7 @@
         "item do menu",
         "link de navegação"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Nav link na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É cada link do menu de navegação.",
       "variations": [],
       "notConfuseWith": [
@@ -776,7 +786,7 @@
         "menu gigante",
         "colunas de categorias"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Mega menu na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o dropdown gigante com colunas, comum em lojas grandes.",
       "variations": [],
       "notConfuseWith": [
@@ -808,7 +818,7 @@
         "menu do celular",
         "ícone de menu"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Hamburger menu na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o ícone ☰ que abre o menu, comum no celular.",
       "variations": [],
       "notConfuseWith": [
@@ -906,7 +916,8 @@
         "tabs",
         "pagination",
         "drawer-offcanvas"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "pagination",
@@ -983,7 +994,7 @@
         "ícones embaixo",
         "app no celular"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Bottom navigation na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a barra de ícones fixa embaixo no celular.",
       "variations": [],
       "notConfuseWith": [
@@ -1045,7 +1056,7 @@
         "link que desce até a seção",
         "pular para parte da página"
       ],
-      "demoType": "reference",
+      "demoType": "scroll",
       "promptExample": "Inclua Anchor link na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o link que rola até uma seção da mesma página.",
       "variations": [],
       "notConfuseWith": [
@@ -1084,7 +1095,8 @@
         "anchor-link",
         "language-switcher",
         "scrollspy"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "language-switcher",
@@ -1103,7 +1115,7 @@
         "bandeirinha",
         "português inglês"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Language switcher na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o seletor de idioma, ex.: PT / EN.",
       "variations": [],
       "notConfuseWith": [],
@@ -1130,7 +1142,7 @@
         "minha conta",
         "sair"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua User menu na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o menu que abre ao clicar na foto/nome do usuário logado.",
       "variations": [],
       "notConfuseWith": [
@@ -1143,6 +1155,45 @@
         "hamburger-menu",
         "mega-menu",
         "dropdown-menu"
+      ]
+    },
+    {
+      "id": "segmented-control",
+      "name": "Segmented control",
+      "nicknamePt": "controle segmentado",
+      "category": "navegacao",
+      "difficulty": "basico",
+      "short": "É a barrinha arredondada de opções coladas em que o fundo da opção ativa desliza ao trocar.",
+      "long": "É aquela barrinha arredondada dividida em 2 a 5 opções coladas, tipo Dia, Semana e Mês ou Lista e Grade, em que a opção escolhida fica destacada com um fundo que desliza de um segmento para o outro quando você toca.",
+      "seenWhen": [
+        "apps de banco e de música",
+        "telas de configurações e filtros"
+      ],
+      "keywords": [
+        "barrinha de opções",
+        "dia semana mês",
+        "fundo que desliza",
+        "opções coladas",
+        "seletor segmentado",
+        "lista ou grade"
+      ],
+      "demoType": "interactive",
+      "promptExample": "Use um segmented control para alternar entre Dia, Semana e Mês: opções coladas numa barrinha arredondada, com o fundo da opção ativa deslizando ao trocar.",
+      "variations": [],
+      "notConfuseWith": [
+        {
+          "id": "tabs",
+          "difference": "São as abas que trocam o conteúdo da tela, geralmente com sublinhado na ativa."
+        },
+        {
+          "id": "pricing-toggle",
+          "difference": "É a chavinha específica de mensal/anual nos planos."
+        }
+      ],
+      "related": [
+        "tabs",
+        "toggle-button",
+        "pill-button"
       ]
     },
     {
@@ -1338,7 +1389,8 @@
         "button-sizes",
         "pill-button",
         "floating-action-button-fab"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "floating-action-button-fab",
@@ -1369,7 +1421,8 @@
         "button-sizes",
         "split-button",
         "pill-button"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "split-button",
@@ -1400,7 +1453,8 @@
         "button-sizes",
         "floating-action-button-fab",
         "pill-button"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "button-group",
@@ -1431,7 +1485,8 @@
         "split-button",
         "cta-button",
         "floating-action-button-fab"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "cta-button",
@@ -1463,7 +1518,8 @@
         "primary-button",
         "button-sizes",
         "split-button"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "text-link-button",
@@ -1494,7 +1550,8 @@
         "button-sizes",
         "copy-button",
         "split-button"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "social-login-button",
@@ -1525,7 +1582,8 @@
         "text-link-button",
         "play-button",
         "cta-button"
-      ]
+      ],
+      "referenceReason": "O fluxo real depende de um serviço, autenticação ou pagamento. A prancha mostra a estrutura sem coletar dados."
     },
     {
       "id": "play-button",
@@ -1556,7 +1614,8 @@
         "button-sizes",
         "split-button",
         "floating-action-button-fab"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "close-button",
@@ -1575,7 +1634,7 @@
         "fechar",
         "botão de fechar"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Close button na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o X que fecha janelas, avisos e painéis.",
       "variations": [],
       "notConfuseWith": [
@@ -1607,7 +1666,7 @@
         "favoritar",
         "ativar desativar"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Toggle button na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o botão que fica ligado/desligado ao clicar, ex.: favoritar.",
       "variations": [],
       "notConfuseWith": [
@@ -1639,7 +1698,7 @@
         "enviando",
         "aguarde"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Loading button na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o botão com rodinha girando enquanto processa.",
       "variations": [],
       "notConfuseWith": [
@@ -1671,7 +1730,7 @@
         "desativado",
         "cinza"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Disabled state na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o botão apagado e não clicável.",
       "variations": [],
       "notConfuseWith": [
@@ -1703,7 +1762,7 @@
         "clicado",
         "focado"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Button states na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. São as aparências ao passar o mouse (hover), clicar (active) e focar (focus).",
       "variations": [],
       "notConfuseWith": [
@@ -1748,7 +1807,8 @@
         "split-button",
         "floating-action-button-fab",
         "pill-button"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "copy-button",
@@ -1798,7 +1858,7 @@
         "campo de texto",
         "caixinha de digitar"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Text input na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o campo de texto comum para digitar.",
       "variations": [],
       "notConfuseWith": [
@@ -1860,7 +1920,7 @@
       "keywords": [
         "campo de e-mail"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Email input na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o campo validado para e-mail.",
       "variations": [],
       "notConfuseWith": [
@@ -1891,7 +1951,7 @@
         "campo numérico",
         "só números"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Number input na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o campo só para números, com setinhas de aumentar/diminuir.",
       "variations": [],
       "notConfuseWith": [
@@ -1923,7 +1983,7 @@
         "mensagem",
         "comentário"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Textarea na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a caixa grande para texto longo.",
       "variations": [],
       "notConfuseWith": [
@@ -1955,7 +2015,7 @@
         "escolher um",
         "setinha"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Select dropdown na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a lista para escolher uma opção clicando na setinha.",
       "variations": [],
       "notConfuseWith": [
@@ -1986,7 +2046,7 @@
         "escolher vários",
         "múltipla escolha em lista"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Multi-select na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a lista para escolher várias opções de uma vez.",
       "variations": [],
       "notConfuseWith": [
@@ -2138,7 +2198,7 @@
         "calendário",
         "escolher data"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Date picker na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o calendárzinho para escolher a data.",
       "variations": [],
       "notConfuseWith": [
@@ -2169,7 +2229,7 @@
         "escolher hora",
         "horário"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Time picker na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o seletor de horário.",
       "variations": [],
       "notConfuseWith": [
@@ -2200,7 +2260,7 @@
         "escolher cor",
         "paleta clicável"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Color picker na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o seletor visual de cor.",
       "variations": [],
       "notConfuseWith": [
@@ -2232,7 +2292,7 @@
         "anexar",
         "upload"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua File upload na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o botão/área para enviar um arquivo.",
       "variations": [],
       "notConfuseWith": [
@@ -2277,7 +2337,8 @@
         "file-upload",
         "range-slider",
         "otp-input"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "otp-input",
@@ -2309,7 +2370,8 @@
         "search-input-autocomplete",
         "rating-input",
         "tags-input"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "search-input-autocomplete",
@@ -2327,7 +2389,7 @@
         "busca com sugestões",
         "pesquisar digitando"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Search input + autocomplete na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a busca que sugere resultados enquanto digita.",
       "variations": [],
       "notConfuseWith": [
@@ -2430,7 +2492,8 @@
         "search-input-autocomplete",
         "rating-input",
         "otp-input"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "rich-text-editor",
@@ -2462,7 +2525,8 @@
         "text-input",
         "placeholder",
         "helper-text"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "placeholder",
@@ -2480,7 +2544,7 @@
         "texto dentro do campo",
         "exemplo no campo"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Placeholder na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o texto de exemplo dentro do campo vazio.",
       "variations": [],
       "notConfuseWith": [
@@ -2511,7 +2575,7 @@
         "nome do campo",
         "título do campo"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Label na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o nome/rótulo acima do campo.",
       "variations": [],
       "notConfuseWith": [
@@ -2542,7 +2606,7 @@
         "ajuda do campo",
         "explicaçãozinha"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Helper text na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o textinho de ajuda abaixo do campo.",
       "variations": [],
       "notConfuseWith": [
@@ -2574,7 +2638,7 @@
         "campo vermelho",
         "inválido"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Validation / error state na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o aviso vermelho quando o preenchimento está errado.",
       "variations": [],
       "notConfuseWith": [
@@ -2618,7 +2682,8 @@
         "multi-select",
         "validation-error-state",
         "captcha"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "captcha",
@@ -2650,6 +2715,45 @@
         "otp-input",
         "multi-step-form",
         "validation-error-state"
+      ],
+      "referenceReason": "O fluxo real depende de um serviço, autenticação ou pagamento. A prancha mostra a estrutura sem coletar dados."
+    },
+    {
+      "id": "floating-label",
+      "name": "Floating label",
+      "nicknamePt": "rótulo flutuante",
+      "category": "formularios-e-inputs",
+      "difficulty": "basico",
+      "short": "É o rótulo que começa dentro do campo e sobe encolhendo para a borda ao focar ou digitar.",
+      "long": "É aquela etiqueta do campo, tipo E-mail ou Senha, que começa dentro da caixa como um placeholder e, quando você clica ou digita, sobe, encolhe e fica flutuando na bordinha do campo, continuando visível mesmo com texto digitado.",
+      "seenWhen": [
+        "telas de login e cadastro",
+        "formulários de aplicativos e bancos"
+      ],
+      "keywords": [
+        "rótulo que sobe",
+        "label que encolhe",
+        "texto do campo flutua",
+        "placeholder que vira título",
+        "etiqueta na borda do input"
+      ],
+      "demoType": "interactive",
+      "promptExample": "Use floating labels nos inputs: o rótulo começa dentro do campo e sobe encolhendo para a borda quando o campo recebe foco ou tem texto.",
+      "variations": [],
+      "notConfuseWith": [
+        {
+          "id": "label",
+          "difference": "É o nome/rótulo fixo acima do campo, que não se move."
+        },
+        {
+          "id": "placeholder",
+          "difference": "É o texto de exemplo dentro do campo vazio, que some ao digitar."
+        }
+      ],
+      "related": [
+        "label",
+        "placeholder",
+        "text-input"
       ]
     },
     {
@@ -2682,7 +2786,8 @@
         "profile-card",
         "product-card",
         "code-block"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "product-card",
@@ -2713,7 +2818,8 @@
         "profile-card",
         "card",
         "pricing-table"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "profile-card",
@@ -2744,7 +2850,8 @@
         "product-card",
         "card",
         "code-block"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "pricing-table",
@@ -2775,7 +2882,8 @@
         "data-table",
         "profile-card",
         "accordion"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "accordion",
@@ -2870,7 +2978,8 @@
         "carousel-slider",
         "lightbox",
         "accordion"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "lightbox",
@@ -2896,7 +3005,8 @@
         "image-gallery",
         "data-table",
         "carousel-slider"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "data-table",
@@ -2927,7 +3037,8 @@
         "pricing-table",
         "map-embed",
         "lightbox"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "timeline",
@@ -2958,7 +3069,8 @@
         "line-chart",
         "data-table",
         "stepper"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "stepper",
@@ -2984,7 +3096,8 @@
         "timeline",
         "faq-section",
         "data-table"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "faq-section",
@@ -3015,7 +3128,8 @@
         "stats-counter-section",
         "accordion",
         "stepper"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "testimonials",
@@ -3046,7 +3160,8 @@
         "social-proof",
         "faq-section",
         "stepper"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "social-proof",
@@ -3078,7 +3193,8 @@
         "testimonials",
         "logo-cloud",
         "faq-section"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "logo-cloud",
@@ -3104,7 +3220,8 @@
         "social-proof",
         "stats-counter-section",
         "testimonials"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "stats-counter-section",
@@ -3136,7 +3253,8 @@
         "faq-section",
         "logo-cloud",
         "bar-chart"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "bar-chart",
@@ -3167,7 +3285,8 @@
         "line-chart",
         "pie-donut-chart",
         "area-chart"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "line-chart",
@@ -3198,7 +3317,8 @@
         "bar-chart",
         "pie-donut-chart",
         "area-chart"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "pie-donut-chart",
@@ -3230,7 +3350,8 @@
         "line-chart",
         "area-chart",
         "bar-chart"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "area-chart",
@@ -3261,7 +3382,8 @@
         "pie-donut-chart",
         "line-chart",
         "bar-chart"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "kanban-board",
@@ -3292,7 +3414,8 @@
         "bar-chart",
         "area-chart",
         "calendar-view"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "calendar-view",
@@ -3318,7 +3441,8 @@
         "kanban-board",
         "map-embed",
         "area-chart"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "map-embed",
@@ -3349,7 +3473,8 @@
         "data-table",
         "calendar-view",
         "video-player"
-      ]
+      ],
+      "referenceReason": "O fluxo real depende de um serviço, autenticação ou pagamento. A prancha mostra a estrutura sem coletar dados."
     },
     {
       "id": "video-player",
@@ -3380,7 +3505,8 @@
         "audio-player",
         "map-embed",
         "calendar-view"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "audio-player",
@@ -3411,7 +3537,8 @@
         "video-player",
         "code-block",
         "map-embed"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "code-block",
@@ -3442,7 +3569,8 @@
         "profile-card",
         "card",
         "audio-player"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "blockquote",
@@ -3469,7 +3597,8 @@
         "code-block",
         "checklist",
         "audio-player"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "checklist",
@@ -3495,7 +3624,8 @@
         "blockquote",
         "code-block",
         "audio-player"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "modal",
@@ -3707,7 +3837,7 @@
         "caixa de aviso",
         "alerta colorido"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Alert na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a caixa de aviso colorida: sucesso, atenção ou erro.",
       "variations": [],
       "notConfuseWith": [
@@ -3738,7 +3868,7 @@
         "faixa de aviso",
         "barra de anúncio"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Banner na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a faixa larga de aviso no topo ou no meio da página.",
       "variations": [],
       "notConfuseWith": [
@@ -3769,7 +3899,7 @@
         "aviso de cookies",
         "aceitar cookies"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Cookie banner na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o aviso de cookies com Aceitar/Recusar.",
       "variations": [],
       "notConfuseWith": [
@@ -3906,7 +4036,8 @@
         "progress-bar",
         "empty-state",
         "loading-spinner"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "empty-state",
@@ -3925,7 +4056,7 @@
         "lista vazia",
         "sem itens"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Empty state na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a tela quando não há nada para mostrar ainda.",
       "variations": [],
       "notConfuseWith": [
@@ -3957,7 +4088,7 @@
         "algo falhou",
         "tela de erro"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Error state na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a tela/mensagem quando algo dá errado.",
       "variations": [],
       "notConfuseWith": [
@@ -3989,7 +4120,7 @@
         "sucesso",
         "check verde"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Success state na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a confirmação visual de que deu certo, ex.: check verde.",
       "variations": [],
       "notConfuseWith": [
@@ -4021,7 +4152,7 @@
         "fale conosco",
         "WhatsApp flutuante"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Chat widget na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o balãozinho de chat no canto inferior.",
       "variations": [],
       "notConfuseWith": [
@@ -4061,7 +4192,8 @@
         "chat-widget",
         "notification-badge",
         "success-state"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "notification-badge",
@@ -4118,7 +4250,8 @@
         "error-state",
         "notification-badge",
         "bottom-sheet"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "bottom-sheet",
@@ -4175,7 +4308,8 @@
         "toast",
         "cookie-banner",
         "banner"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "primary-color",
@@ -4237,7 +4371,8 @@
         "primary-color",
         "accent-color",
         "color-palette"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "accent-color",
@@ -4268,7 +4403,8 @@
         "secondary-color",
         "primary-color",
         "color-palette"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "neutral-palette",
@@ -4300,7 +4436,8 @@
         "dark-mode",
         "light-mode",
         "color-palette"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "semantic-colors",
@@ -4332,7 +4469,8 @@
         "duotone",
         "color-palette",
         "complementary-colors"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "linear-gradient",
@@ -4413,7 +4551,7 @@
         "degradê giratório",
         "roda de cores"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Conic gradient na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o degradê girando em volta de um ponto, tipo roda de cores.",
       "variations": [],
       "notConfuseWith": [
@@ -4444,7 +4582,7 @@
         "manchas de cor",
         "degradê borrado colorido"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Mesh gradient na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o degradê orgânico com várias manchas de cor misturadas.",
       "variations": [],
       "notConfuseWith": [
@@ -4488,7 +4626,8 @@
         "color-palette",
         "conic-gradient",
         "semantic-colors"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "monochrome",
@@ -4514,7 +4653,8 @@
         "duotone",
         "tint",
         "mesh-gradient"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "tint",
@@ -4545,7 +4685,8 @@
         "shade",
         "light-mode",
         "monochrome"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "shade",
@@ -4576,7 +4717,8 @@
         "tint",
         "dark-mode",
         "opacity-transparency"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "opacity-transparency",
@@ -4630,7 +4772,8 @@
         "opacity-transparency",
         "dark-mode",
         "shade"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "dark-mode",
@@ -4662,7 +4805,8 @@
         "light-mode",
         "shade",
         "linear-gradient"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "light-mode",
@@ -4693,7 +4837,8 @@
         "dark-mode",
         "tint",
         "linear-gradient"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "color-palette",
@@ -4724,7 +4869,8 @@
         "duotone",
         "complementary-colors",
         "conic-gradient"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "design-tokens",
@@ -4750,7 +4896,8 @@
         "color-palette",
         "complementary-colors",
         "light-mode"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "complementary-colors",
@@ -4781,7 +4928,8 @@
         "color-palette",
         "duotone",
         "semantic-colors"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "serif-font",
@@ -4908,7 +5056,8 @@
         "monospace-font",
         "font-weight",
         "sans-serif-font"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "font-weight",
@@ -4971,7 +5120,8 @@
         "highlight-marker-text",
         "text-shadow",
         "gradient-text"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "line-height",
@@ -5052,7 +5202,7 @@
         "à esquerda",
         "justificado"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Text alignment na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o alinhamento: esquerda, centro, direita ou justificado.",
       "variations": [],
       "notConfuseWith": [
@@ -5097,7 +5247,8 @@
         "letter-spacing",
         "monospace-font",
         "text-alignment"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "gradient-text",
@@ -5115,7 +5266,7 @@
         "texto degradê",
         "letra colorida degradê"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Gradient text na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o texto preenchido com degradê de cores.",
       "variations": [],
       "notConfuseWith": [
@@ -5146,7 +5297,7 @@
         "texto vazado",
         "só contorno da letra"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Outline text na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o texto só com contorno, vazado por dentro.",
       "variations": [],
       "notConfuseWith": [
@@ -5190,7 +5341,8 @@
         "outline-text",
         "gradient-text",
         "font-weight"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "truncate-ellipsis",
@@ -5208,7 +5360,7 @@
         "texto cortado com reticências",
         "não coube"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Truncate / ellipsis na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o texto cortado com ... quando não cabe.",
       "variations": [],
       "notConfuseWith": [
@@ -5239,7 +5391,7 @@
         "limitar linhas",
         "cortar depois de 2 linhas"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Line clamp na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É limitar o texto a X linhas e cortar com ...",
       "variations": [],
       "notConfuseWith": [
@@ -5284,7 +5436,8 @@
         "text-shadow",
         "outline-text",
         "gradient-text"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "underline-link-style",
@@ -5310,7 +5463,8 @@
         "highlight-marker-text",
         "text-shadow",
         "line-clamp"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "text-shadow",
@@ -5328,7 +5482,7 @@
         "sombra no texto",
         "texto com sombra"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Text shadow na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a sombra atrás do texto.",
       "variations": [],
       "notConfuseWith": [
@@ -5554,7 +5708,7 @@
         "contorno",
         "linha em volta"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Border na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a linha de contorno do elemento.",
       "variations": [],
       "notConfuseWith": [
@@ -5585,7 +5739,7 @@
         "borda tracejada",
         "risquinhos"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Dashed border na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a borda tracejada.",
       "variations": [],
       "notConfuseWith": [
@@ -5630,7 +5784,8 @@
         "gap",
         "border",
         "dashed-border"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "shadow-elevation",
@@ -5681,7 +5836,7 @@
         "afundado",
         "cavado"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Inner shadow na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a sombra por dentro, dando efeito de afundado.",
       "variations": [],
       "notConfuseWith": [
@@ -5806,7 +5961,7 @@
         "respiro",
         "área vazia"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Whitespace na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o espaço vazio/respiro do layout.",
       "variations": [],
       "notConfuseWith": [
@@ -5837,7 +5992,7 @@
         "proporção da imagem",
         "formato quadrado ou retangular"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Aspect ratio na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a proporção largura x altura, ex.: 16:9, 1:1, 4:5.",
       "variations": [],
       "notConfuseWith": [
@@ -5881,7 +6036,8 @@
         "border",
         "aspect-ratio",
         "blob-shape"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "blob-shape",
@@ -5913,7 +6069,8 @@
         "circle-shape",
         "pill-shape",
         "outline-ring"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "outline-icon",
@@ -6037,7 +6194,8 @@
         "duotone-icon",
         "filled-icon",
         "outline-icon"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "favicon",
@@ -6068,7 +6226,8 @@
         "duotone-icon",
         "filled-icon",
         "outline-icon"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "logo",
@@ -6095,7 +6254,8 @@
         "favicon",
         "emoji-picker",
         "icon-set-library"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "emoji-picker",
@@ -6127,7 +6287,8 @@
         "emoji-reactions",
         "logo",
         "favicon"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "emoji-reactions",
@@ -6159,7 +6320,8 @@
         "emoji-picker",
         "illustration",
         "logo"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "illustration",
@@ -6186,7 +6348,8 @@
         "emoji-reactions",
         "svg",
         "emoji-picker"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "svg",
@@ -6218,7 +6381,8 @@
         "lottie-animation",
         "gif",
         "image-filter"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "lottie-animation",
@@ -6250,7 +6414,8 @@
         "svg",
         "gif",
         "favicon"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "gif",
@@ -6281,7 +6446,8 @@
         "lottie-animation",
         "image-filter",
         "svg"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "image-filter",
@@ -6300,7 +6466,7 @@
         "preto e branco",
         "efeito na imagem"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Image filter na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o filtro/efeito sobre a foto, ex.: preto e branco, sépia.",
       "variations": [],
       "notConfuseWith": [
@@ -6344,7 +6510,8 @@
         "image-filter",
         "avatar-group",
         "gif"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "avatar-group",
@@ -6375,7 +6542,8 @@
         "avatar",
         "badge",
         "image-filter"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "badge",
@@ -6407,7 +6575,8 @@
         "thumbnail",
         "avatar-group",
         "verified-check"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "verified-check",
@@ -6434,7 +6603,8 @@
         "badge",
         "thumbnail",
         "avatar-group"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "thumbnail",
@@ -6465,7 +6635,8 @@
         "badge",
         "image-filter",
         "gif"
-      ]
+      ],
+      "referenceReason": "A demonstração fiel precisa de um arquivo de mídia apropriado. A prancha registra a aparência ou a função esperada."
     },
     {
       "id": "glassmorphism",
@@ -6627,7 +6798,8 @@
         "neo-brutalism",
         "flat-design",
         "claymorphism"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "flat-design",
@@ -6690,7 +6862,8 @@
         "grain-noise-texture",
         "pattern-texture-background",
         "flat-design"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "grain-noise-texture",
@@ -6722,7 +6895,8 @@
         "pattern-texture-background",
         "skeuomorphism",
         "glow-neon-effect"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "glow-neon-effect",
@@ -6741,7 +6915,7 @@
         "luz em volta",
         "luminoso"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Glow / neon effect na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o brilho luminoso em volta de texto/botão.",
       "variations": [],
       "notConfuseWith": [
@@ -6772,7 +6946,7 @@
         "desfoque atrás",
         "fundo borrado"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Backdrop blur na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o desfoque do que está atrás de um elemento translúcido.",
       "variations": [],
       "notConfuseWith": [
@@ -6816,7 +6990,8 @@
         "flat-design",
         "neo-brutalism",
         "backdrop-blur"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "clip-path",
@@ -6834,7 +7009,7 @@
         "recorte em forma",
         "cortado em diagonal"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Clip-path na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o recorte do elemento em forma personalizada.",
       "variations": [],
       "notConfuseWith": [
@@ -6866,7 +7041,7 @@
         "mostrar só parte",
         "recorte suave"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Mask na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a máscara que mostra só parte da imagem/elemento.",
       "variations": [],
       "notConfuseWith": [
@@ -6911,7 +7086,8 @@
         "grid-dot-background",
         "aurora-gradient-background",
         "grain-noise-texture"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "editorial-style",
@@ -6943,7 +7119,8 @@
         "retro-y2k-style",
         "pattern-texture-background",
         "mask"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "retro-y2k-style",
@@ -6976,7 +7153,8 @@
         "editorial-style",
         "aurora-gradient-background",
         "pattern-texture-background"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "aurora-gradient-background",
@@ -7007,7 +7185,8 @@
         "grid-dot-background",
         "pattern-texture-background",
         "backdrop-blur"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "grid-dot-background",
@@ -7026,7 +7205,7 @@
         "pontinhos",
         "grade de fundo"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Grid / dot background na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o fundo com grade ou pontinhos, estilo papel quadriculado.",
       "variations": [],
       "notConfuseWith": [
@@ -7070,7 +7249,8 @@
         "glow-neon-effect",
         "grid-dot-background",
         "animated-border-border-beam"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "animated-border-border-beam",
@@ -7096,7 +7276,8 @@
         "spotlight-effect",
         "grid-dot-background",
         "aurora-gradient-background"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "easing",
@@ -7115,7 +7296,7 @@
         "aceleração",
         "desaceleração"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Easing na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a curva de velocidade da animação: começa rápido, termina suave etc.",
       "variations": [],
       "notConfuseWith": [
@@ -7146,7 +7327,7 @@
         "tempo da animação",
         "rápido ou lento"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Duration na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É quanto tempo a animação dura.",
       "variations": [],
       "notConfuseWith": [
@@ -7177,7 +7358,7 @@
         "atraso",
         "espera antes de animar"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Delay na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o atraso antes de a animação começar.",
       "variations": [],
       "notConfuseWith": [],
@@ -7204,7 +7385,7 @@
         "elástico",
         "balança e volta"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Spring animation na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a animação elástica tipo mola, que passa um pouco e volta.",
       "variations": [],
       "notConfuseWith": [
@@ -7236,7 +7417,7 @@
         "pulando",
         "efeito bola"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Bounce na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o efeito quicando.",
       "variations": [],
       "notConfuseWith": [
@@ -7268,7 +7449,7 @@
         "sumir suave",
         "transparência"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Fade in / out na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É aparecer/sumir suavemente pela transparência.",
       "variations": [],
       "notConfuseWith": [],
@@ -7295,7 +7476,7 @@
         "entra de lado",
         "entra de baixo"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Slide in na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É entrar deslizando de um lado.",
       "variations": [],
       "notConfuseWith": [
@@ -7327,7 +7508,7 @@
         "aumentando",
         "efeito zoom"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Zoom in / scale na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É crescer/diminuir de tamanho animado.",
       "variations": [],
       "notConfuseWith": [
@@ -7358,7 +7539,7 @@
         "virar carta",
         "girar mostrando verso"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Flip na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É virar como uma carta, mostrando o outro lado.",
       "variations": [],
       "notConfuseWith": [],
@@ -7384,7 +7565,7 @@
         "girando",
         "rotação"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Rotate na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É girar o elemento.",
       "variations": [],
       "notConfuseWith": [],
@@ -7410,7 +7591,7 @@
         "tremendo",
         "balançando de erro"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Shake na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É tremer, comum ao errar senha/campo.",
       "variations": [],
       "notConfuseWith": [],
@@ -7715,7 +7896,7 @@
         "passar o mouse muda",
         "efeito no mouse"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Hover effect na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a mudança visual ao passar o mouse.",
       "variations": [],
       "notConfuseWith": [
@@ -7746,7 +7927,7 @@
         "animaçãozinha ao clicar",
         "resposta visual pequena"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Micro-interaction na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a animaçãozinha de resposta a uma ação, ex.: coração ao curtir.",
       "variations": [],
       "notConfuseWith": [],
@@ -7785,7 +7966,8 @@
         "preloader",
         "micro-interaction",
         "magnetic-button"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "magnetic-button",
@@ -7816,7 +7998,8 @@
         "hover-effect",
         "tilt-3d",
         "page-transition"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "tilt-3d",
@@ -7847,7 +8030,8 @@
         "hover-effect",
         "magnetic-button",
         "zoom-in-scale"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "custom-cursor",
@@ -7873,7 +8057,8 @@
         "tilt-3d",
         "preloader",
         "magnetic-button"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "preloader",
@@ -7904,7 +8089,8 @@
         "page-transition",
         "shimmer",
         "custom-cursor"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "counter-animation",
@@ -7967,7 +8153,8 @@
         "counter-animation",
         "gradient-animation",
         "spring-animation"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "gradient-animation",
@@ -8001,6 +8188,80 @@
       ]
     },
     {
+      "id": "shared-element-transition",
+      "name": "Shared element transition",
+      "nicknamePt": "transição de elemento compartilhado",
+      "category": "animacoes-e-transicoes",
+      "difficulty": "intermediario",
+      "short": "É quando o próprio cartão cresce e vira a tela seguinte, sem trocar de página de uma vez.",
+      "long": "É a transição em que um elemento da tela atual, como um cartão ou foto, cresce e se transforma no elemento principal da tela seguinte. O olho acompanha o mesmo objeto o tempo todo, então a pessoa não perde o contexto nem sente um corte seco entre telas.",
+      "seenWhen": [
+        "abrir um produto numa loja",
+        "abrir uma foto na galeria do celular"
+      ],
+      "keywords": [
+        "cartão que cresce e vira tela",
+        "elemento que expande",
+        "foto que abre crescendo",
+        "transição sem corte"
+      ],
+      "demoType": "interactive",
+      "promptExample": "Use shared element transition: ao clicar no cartão, ele cresce e se transforma na tela de detalhe, sem corte seco entre as telas.",
+      "variations": [],
+      "notConfuseWith": [
+        {
+          "id": "zoom-in-scale",
+          "difference": "É só crescer/diminuir de tamanho animado, sem virar outra tela."
+        },
+        {
+          "id": "page-transition",
+          "difference": "É a animação genérica ao trocar de página/tela."
+        }
+      ],
+      "related": [
+        "zoom-in-scale",
+        "page-transition",
+        "micro-interaction"
+      ]
+    },
+    {
+      "id": "blur-transition",
+      "name": "Blur transition",
+      "nicknamePt": "transição com desfoque",
+      "category": "animacoes-e-transicoes",
+      "difficulty": "basico",
+      "short": "É trocar um ícone ou imagem desfocando, trocando no meio e focando de novo.",
+      "long": "É a troca em que o elemento desfoca rapidinho, muda para o novo ícone ou imagem enquanto está borrado e volta a focar. O desfoque esconde o corte da troca e dá a sensação de que um elemento se transformou no outro.",
+      "seenWhen": [
+        "ícone que muda ao clicar, tipo play/pause",
+        "troca de imagem em listas e galerias"
+      ],
+      "keywords": [
+        "ícone que desfoca e troca",
+        "desfoque na troca",
+        "ícone se transforma",
+        "borrar e focar"
+      ],
+      "demoType": "interactive",
+      "promptExample": "Use blur transition na troca de ícone: desfoca rápido, troca o ícone no meio e foca de novo, para parecer que um se transformou no outro.",
+      "variations": [],
+      "notConfuseWith": [
+        {
+          "id": "backdrop-blur",
+          "difference": "É o desfoque do que está atrás de um elemento translúcido."
+        },
+        {
+          "id": "fade-in-out",
+          "difference": "É aparecer/sumir mudando a transparência, sem desfoque."
+        }
+      ],
+      "related": [
+        "backdrop-blur",
+        "fade-in-out",
+        "micro-interaction"
+      ]
+    },
+    {
       "id": "hover",
       "name": "Hover",
       "nicknamePt": null,
@@ -8016,7 +8277,7 @@
         "passar o mouse",
         "mouse em cima"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Hover na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É passar o mouse sobre o elemento sem clicar.",
       "variations": [],
       "notConfuseWith": [],
@@ -8043,7 +8304,7 @@
         "tocar",
         "apertar"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Click / tap na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É clicar com o mouse ou tocar na tela.",
       "variations": [],
       "notConfuseWith": [
@@ -8074,7 +8335,7 @@
         "clicar duas vezes",
         "toque duplo"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Double-click na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É clicar duas vezes rápido, ex.: curtir foto.",
       "variations": [],
       "notConfuseWith": [
@@ -8105,7 +8366,7 @@
         "segurar apertado",
         "pressionar e segurar"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Long press na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É segurar pressionado por alguns instantes.",
       "variations": [],
       "notConfuseWith": [],
@@ -8144,7 +8405,8 @@
         "sortable-list",
         "swipe",
         "resize-handle"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "sortable-list",
@@ -8175,7 +8437,8 @@
         "drag-and-drop",
         "resize-handle",
         "swipe"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "swipe",
@@ -8206,7 +8469,8 @@
         "resize-handle",
         "drag-and-drop",
         "pull-to-refresh"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "pinch-zoom",
@@ -8232,7 +8496,8 @@
         "swipe",
         "resize-handle",
         "sortable-list"
-      ]
+      ],
+      "referenceReason": "A prancha ilustra o comportamento. Uma reprodução fiel depende do aparelho, das preferências ou da interface do sistema."
     },
     {
       "id": "resize-handle",
@@ -8263,7 +8528,8 @@
         "swipe",
         "sortable-list",
         "drag-and-drop"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "keyboard-shortcuts",
@@ -8289,7 +8555,8 @@
         "resize-handle",
         "context-menu",
         "pinch-zoom"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "context-menu",
@@ -8320,7 +8587,8 @@
         "double-click",
         "click-tap",
         "keyboard-shortcuts"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "copy-to-clipboard",
@@ -8339,7 +8607,7 @@
         "área de transferência",
         "copiar link"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Copy to clipboard na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É copiar texto/link para a área de transferência.",
       "variations": [],
       "notConfuseWith": [],
@@ -8365,7 +8633,7 @@
         "rolagem suave",
         "descer deslizando até a seção"
       ],
-      "demoType": "reference",
+      "demoType": "scroll",
       "promptExample": "Inclua Smooth scroll na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a rolagem suave até uma seção ao clicar num link.",
       "variations": [],
       "notConfuseWith": [],
@@ -8404,6 +8672,45 @@
         "resize-handle",
         "swipe",
         "smooth-scroll"
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
+    },
+    {
+      "id": "overscroll-rubber-band-scrolling",
+      "name": "Overscroll / rubber band scrolling",
+      "nicknamePt": "efeito elástico no fim da rolagem",
+      "category": "interacoes-e-gestos",
+      "difficulty": "basico",
+      "short": "É a lista esticar um pouco além do fim e voltar, como um elástico.",
+      "long": "É o comportamento em que, ao rolar até o fim da lista e continuar puxando, o conteúdo estica um pouco além do limite e volta sozinho ao soltar. Isso avisa, sem texto nenhum, que não há mais conteúdo naquela direção.",
+      "seenWhen": [
+        "fim de listas no celular",
+        "rolagem de conversas e feeds em apps"
+      ],
+      "keywords": [
+        "lista estica e volta",
+        "efeito elástico rolagem",
+        "passou do fim e voltou",
+        "borracha na rolagem"
+      ],
+      "demoType": "interactive",
+      "promptExample": "Adicione overscroll com efeito rubber band: ao passar do fim da lista, o conteúdo estica um pouco e volta ao soltar.",
+      "variations": [],
+      "notConfuseWith": [
+        {
+          "id": "spring-animation",
+          "difference": "É a animação elástica tipo mola em geral, que passa um pouco e volta."
+        },
+        {
+          "id": "pull-to-refresh",
+          "difference": "É puxar a tela para baixo para atualizar o conteúdo."
+        }
+      ],
+      "related": [
+        "spring-animation",
+        "bounce",
+        "pull-to-refresh",
+        "smooth-scroll"
       ]
     },
     {
@@ -8422,7 +8729,7 @@
         "adapta ao celular",
         "funciona em qualquer tela"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Responsive design na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o layout que se adapta a celular, tablet e computador.",
       "variations": [],
       "notConfuseWith": [
@@ -8453,7 +8760,7 @@
         "ponto de mudança",
         "largura que muda o layout"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Breakpoint na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É a largura de tela em que o layout muda.",
       "variations": [],
       "notConfuseWith": [],
@@ -8479,7 +8786,7 @@
         "primeiro celular",
         "pensado para celular"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Mobile-first na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É desenhar primeiro para o celular e depois para telas maiores.",
       "variations": [],
       "notConfuseWith": [
@@ -8523,7 +8830,8 @@
         "safe-area",
         "mobile-first",
         "focus-ring"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "focus-ring",
@@ -8541,7 +8849,7 @@
         "contorno de foco",
         "elemento selecionado pelo teclado"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Focus ring na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o contorno que mostra qual elemento está focado pelo teclado.",
       "variations": [],
       "notConfuseWith": [
@@ -8585,7 +8893,8 @@
         "alt-text",
         "mobile-first",
         "aria-label"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "alt-text",
@@ -8616,7 +8925,8 @@
         "text-scaling",
         "contrast-ratio",
         "aria-label"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "reduced-motion",
@@ -8642,7 +8952,8 @@
         "alt-text",
         "aria-label",
         "contrast-ratio"
-      ]
+      ],
+      "referenceReason": "A prancha ilustra o comportamento. Uma reprodução fiel depende do aparelho, das preferências ou da interface do sistema."
     },
     {
       "id": "aria-label",
@@ -8673,7 +8984,8 @@
         "alt-text",
         "contrast-ratio",
         "mobile-first"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "keyboard-navigation",
@@ -8704,7 +9016,8 @@
         "focus-ring",
         "aria-label",
         "text-scaling"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "text-scaling",
@@ -8722,7 +9035,7 @@
         "aumentar fonte",
         "zoom de texto"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Inclua Text scaling na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É aumentar o tamanho do texto sem quebrar o layout.",
       "variations": [],
       "notConfuseWith": [
@@ -8767,7 +9080,8 @@
         "mobile-first",
         "touch-target",
         "responsive-design"
-      ]
+      ],
+      "referenceReason": "A prancha ilustra o comportamento. Uma reprodução fiel depende do aparelho, das preferências ou da interface do sistema."
     },
     {
       "id": "landing-page",
@@ -8798,7 +9112,8 @@
         "profile-page",
         "product-page",
         "404-page"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "dashboard",
@@ -8825,7 +9140,8 @@
         "landing-page",
         "checkout",
         "pricing-toggle"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "checkout",
@@ -8852,7 +9168,8 @@
         "dashboard",
         "pricing-toggle",
         "landing-page"
-      ]
+      ],
+      "referenceReason": "O fluxo real depende de um serviço, autenticação ou pagamento. A prancha mostra a estrutura sem coletar dados."
     },
     {
       "id": "pricing-toggle",
@@ -8904,7 +9221,8 @@
         "pricing-toggle",
         "infinite-scroll",
         "checkout"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "infinite-scroll",
@@ -8935,7 +9253,8 @@
         "lazy-loading",
         "search-filter-and-sort",
         "pricing-toggle"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "lazy-loading",
@@ -8966,7 +9285,8 @@
         "infinite-scroll",
         "back-to-top-button",
         "search-filter-and-sort"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "back-to-top-button",
@@ -8984,7 +9304,7 @@
         "voltar ao topo",
         "botão de subir"
       ],
-      "demoType": "reference",
+      "demoType": "scroll",
       "promptExample": "Inclua Back-to-top button na interface. O resultado deve ser fácil de reconhecer pela descrição a seguir. É o botão flutuante para voltar ao topo.",
       "variations": [],
       "notConfuseWith": [],
@@ -9018,7 +9338,8 @@
         "back-to-top-button",
         "onboarding",
         "lazy-loading"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "onboarding",
@@ -9045,7 +9366,8 @@
         "newsletter-popup",
         "login-screen",
         "back-to-top-button"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "login-screen",
@@ -9076,7 +9398,8 @@
         "signup-screen",
         "profile-page",
         "onboarding"
-      ]
+      ],
+      "referenceReason": "O fluxo real depende de um serviço, autenticação ou pagamento. A prancha mostra a estrutura sem coletar dados."
     },
     {
       "id": "signup-screen",
@@ -9107,7 +9430,8 @@
         "login-screen",
         "profile-page",
         "onboarding"
-      ]
+      ],
+      "referenceReason": "O fluxo real depende de um serviço, autenticação ou pagamento. A prancha mostra a estrutura sem coletar dados."
     },
     {
       "id": "profile-page",
@@ -9138,7 +9462,8 @@
         "landing-page",
         "product-page",
         "404-page"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "settings-page",
@@ -9170,7 +9495,8 @@
         "profile-page",
         "product-page",
         "404-page"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "product-page",
@@ -9201,7 +9527,8 @@
         "landing-page",
         "404-page",
         "profile-page"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "404-page",
@@ -9232,7 +9559,8 @@
         "landing-page",
         "product-page",
         "profile-page"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "coming-soon-page",
@@ -9264,7 +9592,8 @@
         "404-page",
         "product-page",
         "settings-page"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "cart-drawer",
@@ -9290,7 +9619,8 @@
         "coming-soon-page",
         "404-page",
         "product-page"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "visual-hierarchy",
@@ -9309,7 +9639,7 @@
         "destaque visual",
         "ordem de leitura"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Reforce a visual hierarchy: título bem maior, CTA em destaque e textos de apoio menores.",
       "variations": [],
       "notConfuseWith": [],
@@ -9337,7 +9667,7 @@
         "tudo na mesma linha",
         "organizado"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Aplique Alignment no projeto. Considere alinhado e mostre um exemplo concreto de como isso aparece ou funciona.",
       "variations": [],
       "notConfuseWith": [],
@@ -9365,7 +9695,7 @@
         "agrupado",
         "perto um do outro"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Aplique Proximity no projeto. Considere coisas juntas e mostre um exemplo concreto de como isso aparece ou funciona.",
       "variations": [],
       "notConfuseWith": [],
@@ -9402,7 +9732,8 @@
         "proximity",
         "negative-space",
         "gestalt-principles"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "balance",
@@ -9430,7 +9761,8 @@
         "focal-point",
         "rule-of-thirds",
         "golden-ratio"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "negative-space",
@@ -9449,7 +9781,7 @@
         "respiro",
         "área em branco"
       ],
-      "demoType": "reference",
+      "demoType": "interactive",
       "promptExample": "Aplique Negative space no projeto. Considere espaço vazio e mostre um exemplo concreto de como isso aparece ou funciona.",
       "variations": [],
       "notConfuseWith": [],
@@ -9486,7 +9818,8 @@
         "proximity",
         "repetition",
         "negative-space"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "gestalt-principles",
@@ -9514,7 +9847,8 @@
         "proximity",
         "repetition",
         "negative-space"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "focal-point",
@@ -9542,7 +9876,8 @@
         "balance",
         "rule-of-thirds",
         "golden-ratio"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "rule-of-thirds",
@@ -9570,7 +9905,8 @@
         "focal-point",
         "balance",
         "golden-ratio"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "golden-ratio",
@@ -9598,7 +9934,8 @@
         "focal-point",
         "balance",
         "rule-of-thirds"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "consistency",
@@ -9626,7 +9963,8 @@
         "proximity",
         "repetition",
         "negative-space"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "wireframe",
@@ -9654,7 +9992,8 @@
         "prototype",
         "design-handoff",
         "pixel-perfect"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "mockup",
@@ -9682,7 +10021,8 @@
         "prototype",
         "design-handoff",
         "pixel-perfect"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "prototype",
@@ -9710,7 +10050,8 @@
         "mockup",
         "design-handoff",
         "pixel-perfect"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "design-system",
@@ -9738,7 +10079,8 @@
         "style-guide",
         "consistency",
         "design-handoff"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "ui-kit",
@@ -9766,7 +10108,8 @@
         "style-guide",
         "consistency",
         "design-handoff"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "style-guide",
@@ -9794,7 +10137,8 @@
         "ui-kit",
         "consistency",
         "design-handoff"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "user-flow",
@@ -9822,7 +10166,8 @@
         "persona",
         "information-architecture",
         "usability"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "user-journey",
@@ -9850,7 +10195,8 @@
         "persona",
         "information-architecture",
         "usability"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "persona",
@@ -9878,7 +10224,8 @@
         "user-journey",
         "information-architecture",
         "usability"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "moodboard",
@@ -9905,7 +10252,8 @@
         "wireframe",
         "mockup",
         "style-guide"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "design-handoff",
@@ -9933,7 +10281,8 @@
         "mockup",
         "prototype",
         "pixel-perfect"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "pixel-perfect",
@@ -9961,7 +10310,8 @@
         "mockup",
         "prototype",
         "design-handoff"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "open-graph",
@@ -9998,7 +10348,8 @@
         "meta-tags",
         "link-preview",
         "title-tag"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "meta-description",
@@ -10026,7 +10377,8 @@
         "meta-tags",
         "link-preview",
         "title-tag"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "meta-tags",
@@ -10054,7 +10406,8 @@
         "meta-description",
         "link-preview",
         "title-tag"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "slug",
@@ -10081,7 +10434,8 @@
         "redirect",
         "deep-link",
         "sitemap"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "redirect",
@@ -10108,7 +10462,8 @@
         "slug",
         "deep-link",
         "sitemap"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "viewport",
@@ -10136,7 +10491,8 @@
         "status-bar",
         "home-indicator",
         "app-bar"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "splash-screen",
@@ -10163,7 +10519,8 @@
         "progressive-web-app-pwa",
         "web-manifest",
         "deep-link"
-      ]
+      ],
+      "referenceReason": "A prancha ilustra o comportamento. Uma reprodução fiel depende do aparelho, das preferências ou da interface do sistema."
     },
     {
       "id": "progressive-web-app-pwa",
@@ -10190,7 +10547,8 @@
         "splash-screen",
         "web-manifest",
         "deep-link"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "link-preview",
@@ -10218,7 +10576,8 @@
         "meta-description",
         "meta-tags",
         "title-tag"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "sitemap",
@@ -10245,7 +10604,8 @@
         "slug",
         "redirect",
         "deep-link"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "title-tag",
@@ -10273,7 +10633,8 @@
         "meta-description",
         "meta-tags",
         "link-preview"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "web-manifest",
@@ -10300,7 +10661,8 @@
         "splash-screen",
         "progressive-web-app-pwa",
         "deep-link"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "deep-link",
@@ -10333,7 +10695,8 @@
         "redirect",
         "sitemap",
         "splash-screen"
-      ]
+      ],
+      "referenceReason": "O resultado depende da plataforma que interpreta a URL, os metadados ou a instalação. A prancha mostra a parte observável sem presumir o comportamento de um serviço externo."
     },
     {
       "id": "app-bar",
@@ -10361,7 +10724,8 @@
         "notch",
         "status-bar",
         "home-indicator"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "tab-bar",
@@ -10389,7 +10753,8 @@
         "notch",
         "status-bar",
         "home-indicator"
-      ]
+      ],
+      "referenceReason": "Este termo mantém a prancha visual nesta atualização. Uma demo própria ainda precisa de uma amostra específica para demonstrar a diferença de forma verificável."
     },
     {
       "id": "gesture-navigation",
@@ -10417,7 +10782,8 @@
         "notch",
         "status-bar",
         "home-indicator"
-      ]
+      ],
+      "referenceReason": "A prancha ilustra o comportamento. Uma reprodução fiel depende do aparelho, das preferências ou da interface do sistema."
     },
     {
       "id": "notch",
@@ -10445,7 +10811,8 @@
         "status-bar",
         "home-indicator",
         "app-bar"
-      ]
+      ],
+      "referenceReason": "A prancha ilustra o comportamento. Uma reprodução fiel depende do aparelho, das preferências ou da interface do sistema."
     },
     {
       "id": "status-bar",
@@ -10473,7 +10840,8 @@
         "notch",
         "home-indicator",
         "app-bar"
-      ]
+      ],
+      "referenceReason": "A prancha ilustra o comportamento. Uma reprodução fiel depende do aparelho, das preferências ou da interface do sistema."
     },
     {
       "id": "home-indicator",
@@ -10501,7 +10869,8 @@
         "notch",
         "status-bar",
         "app-bar"
-      ]
+      ],
+      "referenceReason": "A prancha ilustra o comportamento. Uma reprodução fiel depende do aparelho, das preferências ou da interface do sistema."
     },
     {
       "id": "haptic-feedback",
@@ -10529,7 +10898,8 @@
         "notch",
         "status-bar",
         "home-indicator"
-      ]
+      ],
+      "referenceReason": "A prancha ilustra o comportamento. Uma reprodução fiel depende do aparelho, das preferências ou da interface do sistema."
     },
     {
       "id": "user-interface-ui",
@@ -10556,7 +10926,8 @@
         "user-experience-ux",
         "usability",
         "information-architecture"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "user-experience-ux",
@@ -10583,7 +10954,8 @@
         "user-interface-ui",
         "usability",
         "information-architecture"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "usability",
@@ -10611,7 +10983,8 @@
         "user-journey",
         "persona",
         "information-architecture"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "information-architecture",
@@ -10639,7 +11012,8 @@
         "user-journey",
         "persona",
         "usability"
-      ]
+      ],
+      "referenceReason": "É um princípio, um processo ou um artefato de design. A prancha apresenta o conceito; uma interação útil exigiria um cenário específico."
     },
     {
       "id": "conversion-rate",
@@ -10667,7 +11041,8 @@
         "heatmap",
         "scroll-depth",
         "bounce-rate"
-      ]
+      ],
+      "referenceReason": "Uma medição real exige eventos de navegação ou uma amostra de usuários. A referência é ilustrativa."
     },
     {
       "id": "a-b-testing",
@@ -10695,7 +11070,8 @@
         "heatmap",
         "scroll-depth",
         "bounce-rate"
-      ]
+      ],
+      "referenceReason": "Uma medição real exige eventos de navegação ou uma amostra de usuários. A referência é ilustrativa."
     },
     {
       "id": "heatmap",
@@ -10723,7 +11099,8 @@
         "a-b-testing",
         "scroll-depth",
         "bounce-rate"
-      ]
+      ],
+      "referenceReason": "Uma medição real exige eventos de navegação ou uma amostra de usuários. A referência é ilustrativa."
     },
     {
       "id": "scroll-depth",
@@ -10751,7 +11128,8 @@
         "a-b-testing",
         "heatmap",
         "bounce-rate"
-      ]
+      ],
+      "referenceReason": "Uma medição real exige eventos de navegação ou uma amostra de usuários. A referência é ilustrativa."
     },
     {
       "id": "bounce-rate",
@@ -10779,6 +11157,155 @@
         "a-b-testing",
         "heatmap",
         "scroll-depth"
+      ],
+      "referenceReason": "Uma medição real exige eventos de navegação ou uma amostra de usuários. A referência é ilustrativa."
+    },
+    {
+      "id": "frequent-use-animation-rule",
+      "name": "Frequent-use animation rule",
+      "nicknamePt": "ação frequente sem animação",
+      "category": "design-web-e-mobile",
+      "difficulty": "intermediario",
+      "short": "É o princípio de que ação usada toda hora deve abrir na hora, sem animação.",
+      "long": "É a regra de que animações servem para explicar e encantar no uso ocasional, mas atrapalham no uso frequente: menu, aba ou tela que a pessoa abre dezenas de vezes por dia deve responder instantaneamente, sem animação ou com animação mínima.",
+      "seenWhen": [
+        "menus e abas de apps usados todo dia",
+        "atalhos e comandos repetidos no trabalho"
+      ],
+      "keywords": [
+        "abre na hora sem animação",
+        "uso frequente instantâneo",
+        "animação atrapalha",
+        "resposta imediata"
+      ],
+      "demoType": "comparison",
+      "promptExample": "Aplique a regra de uso frequente: ações usadas toda hora abrem instantaneamente, sem animação; reserve animação para transições ocasionais.",
+      "variations": [],
+      "notConfuseWith": [
+        {
+          "id": "duration",
+          "difference": "É só quanto tempo a animação dura, sem a regra de quando animar."
+        },
+        {
+          "id": "micro-interaction",
+          "difference": "É a animaçãozinha de resposta a uma ação."
+        }
+      ],
+      "related": [
+        "duration",
+        "micro-interaction",
+        "usability"
+      ]
+    },
+    {
+      "id": "fitts-law",
+      "name": "Fitts's law",
+      "nicknamePt": "lei de Fitts",
+      "category": "design-web-e-mobile",
+      "difficulty": "basico",
+      "short": "É a regra de que alvo grande e perto é mais rápido e fácil de acertar.",
+      "long": "É o princípio de que o tempo para acertar um alvo depende do tamanho dele e da distância até ele: botão grande e perto do dedo ou do mouse é rápido de clicar; botão pequeno e longe é difícil e gera erro. Por isso ações principais merecem botões maiores e bem posicionados.",
+      "seenWhen": [
+        "botão principal grande em telas de celular",
+        "menus nos cantos da tela, fáceis de alcançar"
+      ],
+      "keywords": [
+        "botão grande e perto",
+        "alvo fácil de acertar",
+        "lei de fitts",
+        "tamanho do botão"
+      ],
+      "demoType": "interactive",
+      "promptExample": "Aplique a lei de Fitts: deixe a ação principal com botão grande e perto de onde o dedo/mouse já está, e alvos secundários menores.",
+      "variations": [],
+      "notConfuseWith": [
+        {
+          "id": "affordance",
+          "difference": "É a pista visual de como um elemento deve ser usado."
+        },
+        {
+          "id": "visual-hierarchy",
+          "difference": "É a ordem de importância visual dos elementos na tela."
+        }
+      ],
+      "related": [
+        "affordance",
+        "visual-hierarchy",
+        "usability"
+      ]
+    },
+    {
+      "id": "hick-law",
+      "name": "Hick's law",
+      "nicknamePt": "lei de Hick",
+      "category": "design-web-e-mobile",
+      "difficulty": "basico",
+      "short": "É a regra de que quanto mais opções, mais tempo a pessoa leva para escolher.",
+      "long": "É o princípio de que o tempo de decisão cresce com o número e a complexidade das opções: menu enxuto e escolha guiada são rápidos; tela cheia de botões iguais trava a pessoa. Cortar, agrupar e destacar a opção principal acelera a escolha.",
+      "seenWhen": [
+        "menus curtos em apps",
+        "planos de assinatura com um destaque"
+      ],
+      "keywords": [
+        "menos opções escolha rápida",
+        "lei de hick",
+        "menu enxuto",
+        "muitas opções trava"
+      ],
+      "demoType": "comparison",
+      "promptExample": "Aplique a lei de Hick: reduza as opções visíveis, agrupe as secundárias e destaque a ação principal para a escolha ser rápida.",
+      "variations": [],
+      "notConfuseWith": [
+        {
+          "id": "visual-hierarchy",
+          "difference": "É a ordem de importância visual dos elementos na tela."
+        },
+        {
+          "id": "gestalt-principles",
+          "difference": "São os princípios de como agrupamos elementos visualmente."
+        }
+      ],
+      "related": [
+        "visual-hierarchy",
+        "gestalt-principles",
+        "usability"
+      ]
+    },
+    {
+      "id": "doherty-threshold",
+      "name": "Doherty threshold",
+      "nicknamePt": "limite de 400 ms",
+      "category": "design-web-e-mobile",
+      "difficulty": "intermediario",
+      "short": "É o limite de 400 ms: se a tela responde mais rápido que isso, parece instantâneo.",
+      "long": "É o princípio de que, quando o sistema responde em menos de 400 milissegundos, a pessoa sente que está no controle e continua no fluxo; acima disso, a espera começa a parecer travamento. Vale para clique, abertura de tela e qualquer resposta da interface.",
+      "seenWhen": [
+        "botão que responde na hora ao clicar",
+        "busca que mostra resultado enquanto digita"
+      ],
+      "keywords": [
+        "responde em 400ms",
+        "limite de 400 milissegundos",
+        "parece travado",
+        "resposta rápida da tela"
+      ],
+      "demoType": "interactive",
+      "promptExample": "Respeite o Doherty threshold: toda ação deve ter resposta visual em menos de 400 ms, nem que seja um estado de carregamento imediato.",
+      "variations": [],
+      "notConfuseWith": [
+        {
+          "id": "duration",
+          "difference": "É só quanto tempo a animação dura."
+        },
+        {
+          "id": "micro-interaction",
+          "difference": "É a animaçãozinha de resposta a uma ação."
+        }
+      ],
+      "related": [
+        "duration",
+        "micro-interaction",
+        "usability"
       ]
     }
   ]

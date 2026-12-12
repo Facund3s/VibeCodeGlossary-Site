@@ -1,6 +1,6 @@
 # Vibe Code Glossary
 
-Glossário visual de webdesign e vibe coding em português. São 353 termos de 16 categorias, com busca por descrição, exemplos visuais e prompts copiáveis. O site é um aplicativo estático em React, Vite e Tailwind CSS, com Framer Motion, GSAP/ScrollTrigger e Lucide.
+Glossário visual de webdesign e vibe coding em português. São 362 termos de 16 categorias, com busca por descrição, exemplos visuais e prompts copiáveis. O site é um aplicativo estático em React, Vite e Tailwind CSS, com Framer Motion, GSAP/ScrollTrigger e Lucide.
 
 ## Rodar localmente
 
@@ -31,13 +31,16 @@ O build fica em `dist/`. A publicação no GitHub Pages usa a base `/VibeCodeGlo
 
 ## Cobertura dos exemplos
 
-- **Interações** · Dropdown menu, Drawer / offcanvas, Tabs, Pagination, Command palette, Copy button, Password input, Checkbox, Radio button, Toggle switch, Range slider, Quantity stepper, Rating input, Accordion, Carousel / slider, Modal, Confirmation dialog, Toast, Snackbar, Tooltip, Popover, Progress bar, Notification badge, Bottom sheet, Pricing toggle.
-- **Animações em loop** · Skeleton loader, Loading spinner, Pulse, Shimmer, Marquee, Typewriter effect, Counter animation, Gradient animation.
-- **Rolagem** · Scrollspy, Parallax, Scroll-trigger, Scroll-linked, Sticky, Horizontal scroll.
-- **Playgrounds** · Primary color, Linear gradient, Radial gradient, Opacity / transparency, Font weight, Line height, Letter spacing, Border radius, Shadow / elevation, Padding, Margin, Gap.
-- **Comparativos** · Primary button, Secondary button, Ghost button, Outline button, Pill button, Serif font, Sans-serif font, Monospace font, Sharp corners, Rounded corners, Pill shape, Squircle, Circle shape, Outline icon, Filled icon, Duotone icon, Glassmorphism, Neumorphism, Claymorphism, Neo-brutalism, Flat design.
+| Tipo | Termos |
+|---|---:|
+| Interações | 119 |
+| Animações em loop | 8 |
+| Rolagem | 10 |
+| Playgrounds | 12 |
+| Comparativos | 23 |
+| Referências visuais | 190 |
 
-Os demais 281 termos usam ilustrações estáticas originais. Alguns têm prancha própria e os outros usam a prancha da categoria, com o nome e a legenda do termo. O levantamento e o planejamento originais permanecem na raiz.
+A [auditoria nominal](auditoria-exemplos.md) reúne as demos acrescentadas e as referências mantidas. Cada referência explica no modal por que usa uma prancha visual. A verificação automática confere que todos os termos têm um exemplo definido.
 
 ## Próximas fases
 

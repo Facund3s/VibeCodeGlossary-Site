@@ -27,7 +27,7 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - **Overflow** — é o que acontece quando o conteúdo não cabe: corta, rola ou vaza. *Busca:* conteúdo vazando, cortado, barra de rolagem interna.
 - **Video background hero** — é a hero com vídeo rodando ao fundo. *Busca:* vídeo de fundo, fundo em movimento.
 
-## 2. Navegação (16 termos)
+## 2. Navegação (17 termos)
 
 - **Navbar** — é a barra de navegação com os links principais. *Busca:* menu principal, barra de menu, links do topo.
 - **Nav link** — é cada link do menu de navegação. *Busca:* item do menu, link de navegação.
@@ -45,6 +45,7 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - **Table of contents** — é o índice clicável dos tópicos de um texto longo. *Busca:* índice, sumário clicável.
 - **Language switcher** — é o seletor de idioma, ex.: PT / EN. *Busca:* trocar idioma, bandeirinha, português inglês.
 - **User menu** — é o menu que abre ao clicar na foto/nome do usuário logado. *Busca:* menu do perfil, minha conta, sair.
+- **Segmented control** — é a barrinha arredondada de opções coladas (Dia | Semana | Mês) em que o fundo da opção ativa desliza ao trocar. *Busca:* barrinha de opções, dia semana mês, fundo que desliza, opções coladas, seletor segmentado, lista ou grade.
 
 ## 3. Botões e ações (20 termos)
 
@@ -69,7 +70,7 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - **Button sizes** — são os tamanhos pequeno, médio e grande (sm, md, lg). *Busca:* tamanho do botão, botão grande, botão pequeno.
 - **Copy button** — é o botão que copia um texto/link ao clicar. *Busca:* copiar link, copiar texto, botão copiar.
 
-## 4. Formulários e inputs (28 termos)
+## 4. Formulários e inputs (29 termos)
 
 - **Text input** — é o campo de texto comum para digitar. *Busca:* campo de texto, caixinha de digitar.
 - **Password input** — é o campo de senha com olhinho para mostrar/ocultar. *Busca:* campo de senha, olhinho, mostrar senha.
@@ -99,6 +100,7 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - **Validation / error state** — é o aviso vermelho quando o preenchimento está errado. *Busca:* erro no campo, campo vermelho, inválido.
 - **Multi-step form** — é o formulário dividido em etapas 1, 2, 3. *Busca:* formulário em etapas, passo a passo.
 - **Captcha** — é a verificação anti-robô, ex.: não sou um robô. *Busca:* não sou robô, verificação, anti-spam.
+- **Floating label** — é o rótulo que começa dentro do campo e sobe encolhendo para a borda quando o campo recebe foco ou tem texto. *Busca:* rótulo que sobe, label que encolhe, texto do campo flutua, placeholder que vira título, etiqueta na borda do input.
 
 ## 5. Componentes de conteúdo (28 termos)
 
@@ -265,7 +267,7 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - **Spotlight effect** — é o foco de luz que segue o mouse sobre o card/fundo. *Busca:* foco de luz no mouse, holofote.
 - **Animated border / border beam** — é a borda com luz correndo em volta do elemento. *Busca:* borda animada, luz correndo na borda.
 
-## 12. Animações e transições (30 termos)
+## 12. Animações e transições (32 termos)
 
 - **Easing** — é a curva de velocidade da animação: começa rápido, termina suave etc.. *Busca:* suavidade da animação, aceleração, desaceleração.
 - **Duration** — é quanto tempo a animação dura. *Busca:* tempo da animação, rápido ou lento.
@@ -297,8 +299,10 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - **Counter animation** — é o número contando até o valor final. *Busca:* número contando, contador animado.
 - **Confetti animation** — é a chuva de confetes ao concluir algo. *Busca:* confetes, comemoração, chuva colorida.
 - **Gradient animation** — é o degradê do fundo se movendo/mudando de cor. *Busca:* degradê animado, fundo mudando de cor.
+- **Shared element transition** — é quando o próprio cartão cresce e vira a tela seguinte, sem trocar de página de uma vez. *Busca:* cartão que cresce e vira tela, elemento que expande, foto que abre crescendo, transição sem corte.
+- **Blur transition** — é trocar um ícone ou imagem desfocando, trocando no meio e focando de novo. *Busca:* ícone que desfoca e troca, desfoque na troca, ícone se transforma, borrar e focar.
 
-## 13. Interações e gestos (14 termos)
+## 13. Interações e gestos (15 termos)
 
 - **Hover** — é passar o mouse sobre o elemento sem clicar. *Busca:* passar o mouse, mouse em cima.
 - **Click / tap** — é clicar com o mouse ou tocar na tela. *Busca:* clicar, tocar, apertar.
@@ -314,6 +318,7 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - **Copy to clipboard** — é copiar texto/link para a área de transferência. *Busca:* copiar, área de transferência, copiar link.
 - **Smooth scroll** — é a rolagem suave até uma seção ao clicar num link. *Busca:* rolagem suave, descer deslizando até a seção.
 - **Pull to refresh** — é puxar a tela para baixo para atualizar, no celular. *Busca:* puxar para atualizar, atualizar puxando.
+- **Overscroll / rubber band scrolling** — é a lista esticar um pouco além do fim e voltar, como um elástico. *Busca:* lista estica e volta, efeito elástico rolagem, passou do fim e voltou, borracha na rolagem.
 
 ## 14. Responsivo e acessibilidade visual (12 termos)
 
@@ -351,7 +356,7 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - **Coming soon page** — é a página de em breve, antes do lançamento. *Busca:* em breve, lançamento, contagem para abrir.
 - **Cart drawer** — é o carrinho que desliza da lateral ao adicionar produto. *Busca:* carrinho lateral, sacola que abre do lado.
 
-## 16. Design, web e mobile (53 termos)
+## 16. Design, web e mobile (57 termos)
 
 - **Visual hierarchy** — é a ordem de importância visual: o olho sabe o que olhar primeiro pelo tamanho, cor e posição. *Busca:* o que olhar primeiro, destaque visual, ordem de leitura. *Prompt:* "Reforce a visual hierarchy: título bem maior, CTA em destaque e textos de apoio menores."
 - **Alignment** — é alinhar elementos numa mesma linha ou grade para a tela parecer organizada. *Busca:* alinhado, tudo na mesma linha, organizado.
@@ -406,15 +411,19 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - **Heatmap** — é o mapa de calor que mostra onde as pessoas mais clicam e olham. *Busca:* mapa de calor, onde clicam, áreas quentes da tela.
 - **Scroll depth** — é até onde as pessoas rolam a página antes de sair. *Busca:* até onde rolam, profundidade da rolagem, leu até o fim.
 - **Bounce rate** — é a porcentagem de pessoas que entram e saem sem fazer nada. *Busca:* saiu sem fazer nada, taxa de rejeição, entrou e saiu.
+- **Frequent-use animation rule** — é o princípio de que ação usada toda hora deve abrir na hora, sem animação. *Busca:* abre na hora sem animação, uso frequente instantâneo, animação atrapalha, resposta imediata.
+- **Fitts's law** — é a regra de que alvo grande e perto é mais rápido e fácil de acertar. *Busca:* botão grande e perto, alvo fácil de acertar, lei de fitts, tamanho do botão.
+- **Hick's law** — é a regra de que quanto mais opções, mais tempo a pessoa leva para escolher. *Busca:* menos opções escolha rápida, lei de hick, menu enxuto, muitas opções trava.
+- **Doherty threshold** — é o limite de 400 ms: se a tela responde mais rápido que isso, parece instantâneo. *Busca:* responde em 400ms, limite de 400 milissegundos, parece travado, resposta rápida da tela.
 
 ## Resumo do levantamento
 
-**Total: 353 termos únicos.**
+**Total: 362 termos únicos.**
 
 - Estrutura e layout: 18
-- Navegação: 16
+- Navegação: 17
 - Botões e ações: 20
-- Formulários e inputs: 28
+- Formulários e inputs: 29
 - Componentes de conteúdo: 28
 - Feedback, estados e overlays: 22
 - Cores: 20
@@ -422,11 +431,11 @@ Formato de cada termo: nome em inglês (como se pede no prompt) + explicação c
 - Forma, borda e espaçamento: 18
 - Ícones, emojis e mídia: 18
 - Efeitos e estilos visuais: 20
-- Animações e transições: 30
-- Interações e gestos: 14
+- Animações e transições: 32
+- Interações e gestos: 15
 - Responsivo e acessibilidade visual: 12
 - Padrões de página e funções: 18
-- Design, web e mobile: 53
+- Design, web e mobile: 57
 
 ## Estrutura sugerida de cada card do site
 

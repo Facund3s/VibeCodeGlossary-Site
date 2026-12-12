@@ -3,6 +3,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { ChevronLeft, ChevronRight, Bell, Heart, Star, Plus, Search, Eye, Copy } from 'lucide-react'
 import { useReducedMotion } from 'framer-motion'
 import Reference from './Reference'
+import { pendingDemos } from './PendingDemos'
+import { expandedDemos } from './ExpandedDemos'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
@@ -118,9 +120,9 @@ function Loop({ id, reduced }) {
   }, [id, paused, run])
   const content = { marquee: '✦ DESIGN     ✦ WEB     ✦ INTERFACE', 'typewriter-effect': 'Olá, mundo!', 'counter-animation': number,
     pulse: <Heart />, 'loading-spinner': '', shimmer: '', 'gradient-animation': 'Degradê animado', 'skeleton-loader': <><i/><i/><i/></> }
-  return <><div key={run} className={'loop ' + id} style={{ '--play': paused ? 'paused' : 'running' }}>
+  return <><div key={run} className={'loop ' + id} data-running={!paused} style={{ '--play': paused ? 'paused' : 'running' }}>
     <div>{content[id]}</div></div><div className="demo-row"><button onClick={() => setPaused(!paused)}>{paused ? 'Reproduzir' : 'Pausar'}</button>
-    <button onClick={() => { setNumber(0); setRun(run + 1); setPaused(Boolean(reduced)) }}>Repetir</button></div></>
+    <button onClick={() => { setNumber(0); setRun(run + 1); setPaused(false) }}>Repetir</button></div></>
 }
 
 function ScrollDemo({ id, reduced }) {
@@ -214,6 +216,8 @@ export function Sample({ id }) {
 export default function Demo({ term, terms, onSettings, ...props }) {
   const reduced = useReducedMotion()
   if (term.demoType === 'reference') return <Reference term={term} />
+  const Component = pendingDemos[term.id] ?? expandedDemos[term.id]
+  if (Component) return <div className={'demo-stage demo-' + term.demoType}><Component term={term} {...props} /></div>
   return <div className={'demo-stage demo-' + term.demoType}>
     {term.demoType === 'interactive' && <Interactive term={term} {...props} />}
     {term.demoType === 'loop' && <Loop id={term.id} reduced={reduced} />}

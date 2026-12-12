@@ -84,6 +84,6 @@ export default function Reference({ term }) {
     illustration(term)+'</svg>'
   return <figure className="reference">
     <img src={'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(source)} alt={'Ilustração de ' + term.name} />
-    <figcaption>O que observar. {term.short}</figcaption>
+    <figcaption><strong>O que observar.</strong> {term.short}{term.referenceReason && <p>{term.referenceReason}</p>}</figcaption>
   </figure>
 }

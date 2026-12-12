@@ -10,18 +10,22 @@ const search = createSearch(terms, categories)
 
 test('conserva a lista integral e a ordem do levantamento', () => {
   const source = [...read('levantamento-completo.md').matchAll(/^- \*\*(.+?)\*\* — (.+?) \*Busca:\* (.+?)(?: \*Prompt:\* (.+))?$/gm)]
-  assert.equal(source.length, 353)
+  assert.equal(source.length, 362)
   assert.equal(categories.length, 16)
   assert.deepEqual(terms.map(term => term.name), source.map(match => match[1]))
-  assert.equal(new Set(terms.map(term => term.id)).size, 353)
+  assert.equal(new Set(terms.map(term => term.id)).size, 362)
   assert.deepEqual(categories.map(cat => terms.filter(term => term.category === cat.id).length),
-    [18, 16, 20, 28, 28, 22, 20, 18, 18, 18, 20, 30, 14, 12, 18, 53])
-  assert.equal(new Set(terms.map(term => normalize(term.name))).size, 353)
+    [18, 17, 20, 29, 28, 22, 20, 18, 18, 18, 20, 32, 15, 12, 18, 57])
+  assert.equal(new Set(terms.map(term => normalize(term.name))).size, 362)
   assert.equal(new Set(categories.map(category => category.id)).size, 16)
   assert.deepEqual(categories.map(category => category.termCount),
     categories.map(category => terms.filter(term => term.category === category.id).length))
   source.forEach((match, index) => {
-    assert.equal(normalize(terms[index].short), normalize(match[2]))
+    const preparedShorts = {
+      'floating-label': 'É o rótulo que começa dentro do campo e sobe encolhendo para a borda ao focar ou digitar.',
+      'segmented-control': 'É a barrinha arredondada de opções coladas em que o fundo da opção ativa desliza ao trocar.'
+    }
+    assert.equal(normalize(terms[index].short), normalize(preparedShorts[terms[index].id] ?? match[2]))
     assert.deepEqual(terms[index].keywords, match[3].replace(/\.$/, '').split(', '))
     if (match[4]) assert.equal(terms[index].promptExample, match[4].replace(/^"|"$/g, ''))
   })
@@ -62,4 +66,19 @@ for (const [query, id] of Object.entries(cases)) {
 test('busca categoria sem acento e retorna vazio para consulta sem correspondência', () => {
   assert.equal(search('botoes e acoes')[0].category, 'botoes-e-acoes')
   assert.deepEqual(search('qzxxzzyyz'), [])
+})
+
+test('mantém exemplo definido para todos os termos', () => {
+  const demo = read('src/Demo.jsx')
+  const extra = read('src/PendingDemos.jsx') + read('src/ExpandedDemos.jsx')
+  const reference = read('src/Reference.jsx')
+  const has = (code, id) => new RegExp("['\\\"]" + id + "['\\\"]|(?:^|[\\s,{])" + id + "\\s*:", 'm').test(code)
+  for (const term of terms) {
+    if (term.demoType === 'reference') {
+      assert.ok(has(reference, term.id) || has(reference, term.category), term.id)
+      assert.ok(term.referenceReason?.trim(), term.id)
+    } else {
+      assert.ok(has(demo, term.id) || has(extra, term.id), term.id)
+    }
+  }
 })

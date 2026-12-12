@@ -25,9 +25,14 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 ## Pendentes
 
+_Nenhum item pendente._
+
+## Adicionados
+
 ### 1. Floating label
 
-- **Status:** Pendente
+- **Status:** Adicionado
+- **Adicionado em:** 2026-12-12
 - **Sugerido em:** 2026-12-11 (relatório diário das 12h)
 - **Aprovado em:** 2026-12-11
 - **Categoria:** Formulários e inputs (`formularios-e-inputs`) — passaria de 28 para 29 termos
@@ -91,16 +96,17 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 **Checklist ao adicionar:**
 
-- [ ] Linha no `levantamento-completo.md` e totais atualizados (354 termos; Formulários e inputs: 29)
-- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 29
-- [ ] Demo interativa em `src/Demo.jsx`
-- [ ] Contagens em `test/glossary.test.js` atualizadas para 354
-- [ ] `npm test` e `npm run build` passando
-- [ ] Status deste item mudado para Adicionado
+- [x] Linha no `levantamento-completo.md` e totais atualizados (354 termos; Formulários e inputs: 29)
+- [x] Objeto no `terms.json` e `termCount` da categoria atualizado para 29
+- [x] Demo interativa em `src/Demo.jsx`
+- [x] Contagens em `test/glossary.test.js` atualizadas para 354
+- [x] `npm test` e `npm run build` passando
+- [x] Status deste item mudado para Adicionado
 
 ### 2. Shared element transition
 
-- **Status:** Pendente
+- **Status:** Adicionado
+- **Adicionado em:** 2026-12-12
 - **Sugerido em:** 2026-12-12 (vídeo do @jorgedaweb, "10 detalhes de design")
 - **Aprovado em:** 2026-12-12
 - **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 30 para 31 termos
@@ -163,16 +169,17 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 **Checklist ao adicionar:**
 
-- [ ] Linha no `levantamento-completo.md` e totais atualizados (355 termos; Animações e transições: 31)
-- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 31
-- [ ] Demo em `src/Demo.jsx` (interactive)
-- [ ] Contagens em `test/glossary.test.js` atualizadas para 355
-- [ ] `npm test` e `npm run build` passando
-- [ ] Status deste item mudado para Adicionado
+- [x] Linha no `levantamento-completo.md` e totais atualizados (355 termos; Animações e transições: 31)
+- [x] Objeto no `terms.json` e `termCount` da categoria atualizado para 31
+- [x] Demo em `src/Demo.jsx` (interactive)
+- [x] Contagens em `test/glossary.test.js` atualizadas para 355
+- [x] `npm test` e `npm run build` passando
+- [x] Status deste item mudado para Adicionado
 
 ### 3. Blur transition
 
-- **Status:** Pendente
+- **Status:** Adicionado
+- **Adicionado em:** 2026-12-12
 - **Sugerido em:** 2026-12-12 (vídeo do @jorgedaweb, "10 detalhes de design")
 - **Aprovado em:** 2026-12-12
 - **Categoria:** Animações e transições (`animacoes-e-transicoes`) — passaria de 31 para 32 termos
@@ -235,16 +242,17 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 **Checklist ao adicionar:**
 
-- [ ] Linha no `levantamento-completo.md` e totais atualizados (356 termos; Animações e transições: 32)
-- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 32
-- [ ] Demo em `src/Demo.jsx` (interactive)
-- [ ] Contagens em `test/glossary.test.js` atualizadas para 356
-- [ ] `npm test` e `npm run build` passando
-- [ ] Status deste item mudado para Adicionado
+- [x] Linha no `levantamento-completo.md` e totais atualizados (356 termos; Animações e transições: 32)
+- [x] Objeto no `terms.json` e `termCount` da categoria atualizado para 32
+- [x] Demo em `src/Demo.jsx` (interactive)
+- [x] Contagens em `test/glossary.test.js` atualizadas para 356
+- [x] `npm test` e `npm run build` passando
+- [x] Status deste item mudado para Adicionado
 
 ### 4. Overscroll / rubber band scrolling
 
-- **Status:** Pendente
+- **Status:** Adicionado
+- **Adicionado em:** 2026-12-12
 - **Sugerido em:** 2026-12-12 (vídeo do @jorgedaweb, "10 detalhes de design")
 - **Aprovado em:** 2026-12-12
 - **Categoria:** Interações e gestos (`interacoes-e-gestos`) — passaria de 14 para 15 termos
@@ -308,16 +316,17 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 **Checklist ao adicionar:**
 
-- [ ] Linha no `levantamento-completo.md` e totais atualizados (357 termos; Interações e gestos: 15)
-- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 15
-- [ ] Demo em `src/Demo.jsx` (interactive)
-- [ ] Contagens em `test/glossary.test.js` atualizadas para 357
-- [ ] `npm test` e `npm run build` passando
-- [ ] Status deste item mudado para Adicionado
+- [x] Linha no `levantamento-completo.md` e totais atualizados (357 termos; Interações e gestos: 15)
+- [x] Objeto no `terms.json` e `termCount` da categoria atualizado para 15
+- [x] Demo em `src/Demo.jsx` (interactive)
+- [x] Contagens em `test/glossary.test.js` atualizadas para 357
+- [x] `npm test` e `npm run build` passando
+- [x] Status deste item mudado para Adicionado
 
 ### 5. Frequent-use animation rule
 
-- **Status:** Pendente
+- **Status:** Adicionado
+- **Adicionado em:** 2026-12-12
 - **Sugerido em:** 2026-12-12 (vídeo do @jorgedaweb, "10 detalhes de design")
 - **Aprovado em:** 2026-12-12
 - **Categoria:** Design, web e mobile (`design-web-e-mobile`) — passaria de 53 para 54 termos
@@ -380,16 +389,17 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 **Checklist ao adicionar:**
 
-- [ ] Linha no `levantamento-completo.md` e totais atualizados (358 termos; Design, web e mobile: 54)
-- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 54
-- [ ] Demo em `src/Demo.jsx` (comparison)
-- [ ] Contagens em `test/glossary.test.js` atualizadas para 358
-- [ ] `npm test` e `npm run build` passando
-- [ ] Status deste item mudado para Adicionado
+- [x] Linha no `levantamento-completo.md` e totais atualizados (358 termos; Design, web e mobile: 54)
+- [x] Objeto no `terms.json` e `termCount` da categoria atualizado para 54
+- [x] Demo em `src/Demo.jsx` (comparison)
+- [x] Contagens em `test/glossary.test.js` atualizadas para 358
+- [x] `npm test` e `npm run build` passando
+- [x] Status deste item mudado para Adicionado
 
 ### 6. Fitts's law
 
-- **Status:** Pendente
+- **Status:** Adicionado
+- **Adicionado em:** 2026-12-12
 - **Sugerido em:** 2026-12-12 (vídeo do @jorgedaweb, "10 detalhes de design")
 - **Aprovado em:** 2026-12-12
 - **Categoria:** Design, web e mobile (`design-web-e-mobile`) — passaria de 54 para 55 termos
@@ -452,16 +462,17 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 **Checklist ao adicionar:**
 
-- [ ] Linha no `levantamento-completo.md` e totais atualizados (359 termos; Design, web e mobile: 55)
-- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 55
-- [ ] Demo em `src/Demo.jsx` (interactive)
-- [ ] Contagens em `test/glossary.test.js` atualizadas para 359
-- [ ] `npm test` e `npm run build` passando
-- [ ] Status deste item mudado para Adicionado
+- [x] Linha no `levantamento-completo.md` e totais atualizados (359 termos; Design, web e mobile: 55)
+- [x] Objeto no `terms.json` e `termCount` da categoria atualizado para 55
+- [x] Demo em `src/Demo.jsx` (interactive)
+- [x] Contagens em `test/glossary.test.js` atualizadas para 359
+- [x] `npm test` e `npm run build` passando
+- [x] Status deste item mudado para Adicionado
 
 ### 7. Hick's law
 
-- **Status:** Pendente
+- **Status:** Adicionado
+- **Adicionado em:** 2026-12-12
 - **Sugerido em:** 2026-12-12 (vídeo do @jorgedaweb, "10 detalhes de design")
 - **Aprovado em:** 2026-12-12
 - **Categoria:** Design, web e mobile (`design-web-e-mobile`) — passaria de 55 para 56 termos
@@ -524,16 +535,17 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 **Checklist ao adicionar:**
 
-- [ ] Linha no `levantamento-completo.md` e totais atualizados (360 termos; Design, web e mobile: 56)
-- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 56
-- [ ] Demo em `src/Demo.jsx` (comparison)
-- [ ] Contagens em `test/glossary.test.js` atualizadas para 360
-- [ ] `npm test` e `npm run build` passando
-- [ ] Status deste item mudado para Adicionado
+- [x] Linha no `levantamento-completo.md` e totais atualizados (360 termos; Design, web e mobile: 56)
+- [x] Objeto no `terms.json` e `termCount` da categoria atualizado para 56
+- [x] Demo em `src/Demo.jsx` (comparison)
+- [x] Contagens em `test/glossary.test.js` atualizadas para 360
+- [x] `npm test` e `npm run build` passando
+- [x] Status deste item mudado para Adicionado
 
 ### 8. Doherty threshold
 
-- **Status:** Pendente
+- **Status:** Adicionado
+- **Adicionado em:** 2026-12-12
 - **Sugerido em:** 2026-12-12 (vídeo do @jorgedaweb, "10 detalhes de design")
 - **Aprovado em:** 2026-12-12
 - **Categoria:** Design, web e mobile (`design-web-e-mobile`) — passaria de 56 para 57 termos
@@ -596,16 +608,17 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 **Checklist ao adicionar:**
 
-- [ ] Linha no `levantamento-completo.md` e totais atualizados (361 termos; Design, web e mobile: 57)
-- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 57
-- [ ] Demo em `src/Demo.jsx` (interactive)
-- [ ] Contagens em `test/glossary.test.js` atualizadas para 361
-- [ ] `npm test` e `npm run build` passando
-- [ ] Status deste item mudado para Adicionado
+- [x] Linha no `levantamento-completo.md` e totais atualizados (361 termos; Design, web e mobile: 57)
+- [x] Objeto no `terms.json` e `termCount` da categoria atualizado para 57
+- [x] Demo em `src/Demo.jsx` (interactive)
+- [x] Contagens em `test/glossary.test.js` atualizadas para 361
+- [x] `npm test` e `npm run build` passando
+- [x] Status deste item mudado para Adicionado
 
 ### 9. Segmented control
 
-- **Status:** Pendente
+- **Status:** Adicionado
+- **Adicionado em:** 2026-12-12
 - **Sugerido em:** 2026-12-12 (relatório diário das 12h)
 - **Categoria:** Navegação (`navegacao`) — passaria de 16 para 17 termos
 - **Total do glossário:** passaria de 361 para 362 termos
@@ -669,13 +682,9 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 
 **Checklist ao adicionar:**
 
-- [ ] Linha no `levantamento-completo.md` e totais atualizados (362 termos; Navegação: 17)
-- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 17
-- [ ] Demo em `src/Demo.jsx` (interactive)
-- [ ] Contagens em `test/glossary.test.js` atualizadas para 362
-- [ ] `npm test` e `npm run build` passando
-- [ ] Status deste item mudado para Adicionado
-
-## Adicionados
-
-_Nenhum ainda._
+- [x] Linha no `levantamento-completo.md` e totais atualizados (362 termos; Navegação: 17)
+- [x] Objeto no `terms.json` e `termCount` da categoria atualizado para 17
+- [x] Demo em `src/Demo.jsx` (interactive)
+- [x] Contagens em `test/glossary.test.js` atualizadas para 362
+- [x] `npm test` e `npm run build` passando
+- [x] Status deste item mudado para Adicionado
