@@ -917,6 +917,83 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 - [ ] `npm test` e `npm run build` passando
 - [ ] Status deste item mudado para Adicionado
 
+### 23. Chip
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-13 (relatório diário das 12h)
+- **Categoria:** Componentes de conteúdo (`componentes-de-conteudo`) — passaria de 28 para 29 termos
+- **Total do glossário:** passaria de 375 para 376 termos
+- **Apelido em português:** etiquetinha clicável
+- **Explicação:** É aquela etiquetinha pequena e arredondada, com um texto curto dentro, que serve para filtrar, escolher ou mostrar uma seleção: as categorias no topo do YouTube ("Música", "Jogos", "Ao vivo"), os filtros de uma loja e as etiquetas com um × para remover, como os destinatários de um e-mail. Clicando, ela acende para mostrar que está selecionada; no tipo removível, o × tira a etiqueta da lista.
+- **Por que vale adicionar:** É um dos componentes mais vistos em apps e sites, e quem não sabe o nome descreve como "tagzinha", "pílula de filtro" ou "botãozinho de categoria". Temos Badge, Pill button e Tags input, mas nenhum deles é o chip: falta justamente o termo que as bibliotecas de UI (Material Design, shadcn etc.) usam para esse componente.
+- **Não confundir com:** badge (selinho estático de aviso, tipo "Novo" ou "-20%", que não se clica para filtrar), pill-button (o formato de cápsula de um botão de ação) e tags-input (o campo onde se digitam etiquetas novas).
+- **Palavras-chave de busca:** etiquetinha de filtro, tag clicável, pílula de categoria, filtro arredondado, etiqueta com x para remover.
+- **Ideia de demo no modal:** fileira de chips de filtro clicáveis (Todos, Música, Jogos, Ao vivo) que acendem ao selecionar e filtram uma listinha embaixo, mais chips removíveis com × que somem ao clicar.
+- **Como pedir num prompt:** "Use chips de filtro no topo da lista: etiquetinhas arredondadas e clicáveis, com a selecionada destacada em azul, e chips removíveis com × para os filtros ativos."
+
+**Linha para o `levantamento-completo.md`** (na seção Componentes de conteúdo):
+
+```markdown
+- **Chip** — é a etiquetinha arredondada e clicável de filtro ou seleção, às vezes com × para remover. *Busca:* etiquetinha de filtro, tag clicável, pílula de categoria, filtro arredondado, etiqueta com x para remover.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "chip",
+  "name": "Chip",
+  "nicknamePt": "etiquetinha clicável",
+  "category": "componentes-de-conteudo",
+  "difficulty": "basico",
+  "short": "É a etiquetinha arredondada e clicável de filtro ou seleção, às vezes com × para remover.",
+  "long": "É aquela etiquetinha pequena e arredondada, com um texto curto dentro, que serve para filtrar, escolher ou mostrar uma seleção: as categorias no topo do YouTube (\"Música\", \"Jogos\", \"Ao vivo\"), os filtros de uma loja e as etiquetas com um × para remover, como os destinatários de um e-mail. Clicando, ela acende para mostrar que está selecionada; no tipo removível, o × tira a etiqueta da lista. Os tipos mais comuns são o filter chip (filtrar), o choice chip (escolher uma opção) e o input chip (item selecionado, removível).",
+  "seenWhen": [
+    "categorias no topo do YouTube e de apps de vídeo",
+    "filtros de loja e de busca",
+    "destinatários e etiquetas removíveis em e-mail"
+  ],
+  "keywords": [
+    "etiquetinha de filtro",
+    "tag clicável",
+    "pílula de categoria",
+    "filtro arredondado",
+    "etiqueta com x para remover"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use chips de filtro no topo da lista: etiquetinhas arredondadas e clicáveis, com a selecionada destacada em azul, e chips removíveis com × para os filtros ativos.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "badge",
+      "difference": "É o selinho estático de aviso (Novo, -20%), sem clique para filtrar ou selecionar."
+    },
+    {
+      "id": "pill-button",
+      "difference": "É o botão de ação em formato de cápsula; o chip é a etiqueta de filtro/seleção."
+    },
+    {
+      "id": "tags-input",
+      "difference": "É o campo onde se digitam etiquetas novas; o chip é a etiqueta em si."
+    }
+  ],
+  "related": [
+    "badge",
+    "toggle-button",
+    "search-filter-and-sort"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (376 termos; Componentes de conteúdo: 29)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 29
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 376
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
 ## Adicionados
 
 ### 1. Floating label
