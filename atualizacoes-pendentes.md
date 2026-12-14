@@ -994,6 +994,83 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 - [ ] `npm test` e `npm run build` passando
 - [ ] Status deste item mudado para Adicionado
 
+### 24. Input mask
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-14 (relatório diário das 12h)
+- **Categoria:** Formulários e inputs (`formularios-e-inputs`) — passaria de 29 para 30 termos
+- **Total do glossário:** passaria de 376 para 377 termos
+- **Apelido em português:** máscara de campo
+- **Explicação:** É aquela formatação automática que aparece enquanto você digita num campo: você digita só os números do CPF e ele vai virando 000.000.000-00 sozinho, com os pontos e o traço entrando nos lugares certos. Vale também para telefone (00) 00000-0000, CEP, data e número de cartão. A pessoa digita "corrido" e o campo arruma a pontuação em tempo real, sem ela precisar pensar onde vai cada símbolo.
+- **Por que vale adicionar:** É um comportamento que aparece em praticamente todo cadastro brasileiro (CPF, telefone, CEP) e quem não sabe o nome descreve como "o campo que formata sozinho" ou "pontinhos automáticos do CPF". Temos Placeholder, Number input e Validation / error state, mas nenhum deles é a máscara: falta o termo que as bibliotecas de formulário usam para pedir esse comportamento numa frase só.
+- **Não confundir com:** mask (a máscara visual que recorta e mostra só parte de uma imagem/elemento), placeholder (o texto cinza de exemplo dentro do campo vazio, que some ao digitar e não formata nada) e validation-error-state (o aviso de que o valor está errado; a máscara formata, mas não confere se o CPF é válido de verdade).
+- **Palavras-chave de busca:** máscara de cpf, formatar telefone ao digitar, campo que formata sozinho, pontinhos automáticos, máscara de cep.
+- **Ideia de demo no modal:** campo de CPF e campo de telefone onde a pessoa digita só números e a pontuação entra sozinha em tempo real, com um botão para alternar entre CPF, telefone e CEP e ver a máscara mudar.
+- **Como pedir num prompt:** "Use input mask nos campos de CPF e telefone: a pessoa digita só números e o campo formata sozinho para 000.000.000-00 e (00) 00000-0000 enquanto digita."
+
+**Linha para o `levantamento-completo.md`** (na seção Formulários e inputs):
+
+```markdown
+- **Input mask** — é a formatação automática do campo enquanto digita, tipo o CPF virando 000.000.000-00 sozinho. *Busca:* máscara de cpf, formatar telefone ao digitar, campo que formata sozinho, pontinhos automáticos, máscara de cep.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "input-mask",
+  "name": "Input mask",
+  "nicknamePt": "máscara de campo",
+  "category": "formularios-e-inputs",
+  "difficulty": "basico",
+  "short": "É a formatação automática do campo enquanto digita, tipo o CPF virando 000.000.000-00 sozinho.",
+  "long": "É aquela formatação automática que aparece enquanto você digita num campo: você digita só os números do CPF e ele vai virando 000.000.000-00 sozinho, com os pontos e o traço entrando nos lugares certos. Vale também para telefone (00) 00000-0000, CEP, data e número de cartão. A pessoa digita corrido e o campo arruma a pontuação em tempo real. A máscara só formata a aparência; conferir se o número é válido de verdade é trabalho da validação.",
+  "seenWhen": [
+    "cadastros com CPF, telefone e CEP",
+    "checkout com número de cartão",
+    "campos de data em formulários"
+  ],
+  "keywords": [
+    "máscara de cpf",
+    "formatar telefone ao digitar",
+    "campo que formata sozinho",
+    "pontinhos automáticos",
+    "máscara de cep"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use input mask nos campos de CPF e telefone: a pessoa digita só números e o campo formata sozinho para 000.000.000-00 e (00) 00000-0000 enquanto digita.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "mask",
+      "difference": "É a máscara visual que recorta e mostra só parte de uma imagem/elemento, não formata campo."
+    },
+    {
+      "id": "placeholder",
+      "difference": "É o texto cinza de exemplo no campo vazio; some ao digitar e não formata nada."
+    },
+    {
+      "id": "validation-error-state",
+      "difference": "É o aviso de valor errado; a máscara formata, mas não confere se o CPF é válido."
+    }
+  ],
+  "related": [
+    "number-input",
+    "text-input",
+    "otp-input"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (377 termos; Formulários e inputs: 30)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 30
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 377
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
 ## Adicionados
 
 ### 1. Floating label
