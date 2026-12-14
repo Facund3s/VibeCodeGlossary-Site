@@ -23,6 +23,76 @@ Na próxima vez que for mexer no código do site, o Codex (ou qualquer IA trabal
 4. Teste na prática os exemplos alterados ou criados, incluindo no celular: o modal abre, a demo responde ao clique/toque/rolagem, dá para repetir/pausar animações em loop e fechar com X, clique fora e Esc.
 5. Ao final, reporte a cobertura final por tipo de demo, o que foi corrigido/criado e o que restou como referência visual com o motivo. Rode `npm test` e `npm run build` antes de entregar.
 
+## Instrução: exemplos visuais reais das 18 animações de texto
+
+Na próxima sessão de código, o Codex (ou qualquer IA trabalhando no repositório) deve garantir que o glossário tenha exemplos visuais reais e testáveis das 18 animações de texto listadas no prompt abaixo — cada efeito rodando de verdade no modal do termo, não imagem parada nem só descrição. Siga o prompt na íntegra: primeiro o inventário em tabela (o que já existe, o que está pendente, o que é novo e como está a demo de cada um), esperando o OK do Felipe, e só depois a implementação, com testes, build e relatório final, sem commit/push/deploy sem perguntar.
+
+<details>
+<summary>Prompt completo (18 animações de texto)</summary>
+
+Quero que o Vibe Code Glossary tenha exemplos visuais reais e testáveis das 18 animações de texto abaixo, no mesmo espírito de um vídeo de referência que vi: cada efeito rodando de verdade na tela, não uma imagem parada nem só uma descrição.
+
+As 18 animações são:
+
+1. Split-flap — placa de aeroporto: letras virando como painel de embarque até formar a palavra
+2. Typewriter — máquina de escrever: texto digitado letra a letra com cursor piscando
+3. Scramble decode — decodificar: letras embaralhadas que vão se resolvendo até formar a palavra
+4. Mask slide — subir da máscara: linhas de texto subindo de trás de uma máscara invisível
+5. Gradient flow — degradê que corre: gradiente animado fluindo dentro das letras
+6. Cascade words — palavras em cascata: palavras entrando uma depois da outra (stagger)
+7. Variable font weight — peso variável: fonte que engrossa e afina animando o peso
+8. Highlight — destaque: palavra ganhando destaque visual animado
+9. Marker highlight — marca-texto: faixa de marca-texto pintando atrás da palavra
+10. Counter — contador: número contando até o valor final
+11. Rotate word — palavra que gira: uma palavra do título trocando em rotação (ex.: "Faço marca / site / design")
+12. Reveal on scroll — revelar no scroll: frase sendo revelada conforme rola
+13. Outline to fill — contorno que enche: texto só com contorno que vai preenchendo
+14. Circle text — texto em círculo: letras dispostas em círculo, girando
+15. Squiggle underline — sublinhado ondulado: sublinhado em onda desenhado sob a palavra
+16. 3D extrude — profundidade 3D: texto com extrusão 3D, camadas atrás da letra
+17. Text mask — foto dentro da letra: imagem recortada dentro do formato das letras
+18. Strike and replace — riscar e trocar: palavra riscada e substituída por outra (ex.: "Genérico" → "Autoral")
+
+## Etapa 1 — inventário antes de mexer (me mostre e espere meu OK)
+
+Leia `terms.json`, `levantamento-completo.md`, `atualizacoes-pendentes.md`, `src/Demo.jsx` e `src/Reference.jsx` e monte uma tabela com as 18 animações acima, dizendo para cada uma:
+
+- já existe como termo no glossário? Qual o id e o nome?
+- está só no arquivo de pendentes?
+- não existe ainda?
+- a demo atual dela é ao vivo e testável (interactive, loop, scroll, playground ou comparison) ou é só referência visual/parada?
+
+Referências que eu já sei e que você deve conferir: Typewriter effect, Mask, Gradient text, Gradient animation, Highlight / marker text, Counter animation, Scroll-trigger, Outline text e Underline link style já existem; Stagger está nos pendentes. Split-flap, scramble decode, variable font weight, rotate word, circle text, 3D extrude, text mask e strike and replace provavelmente são termos novos. Não confie só nisso: confirme no código e me mostre a tabela antes de implementar.
+
+## Etapa 2 — implementação (depois do meu OK na tabela)
+
+1. Para cada uma das 18, o modal do termo precisa ter um exemplo visual real, rodando de verdade:
+   - animação em loop ou com botão de repetir, para dar para ver de novo sem fechar e abrir o modal;
+   - quando fizer sentido, controle simples para testar na prática (ex.: trocar o texto, velocidade, ou clicar para disparar);
+   - reveal on scroll com uma mini área rolável dentro do modal;
+   - counter contando de verdade até um valor, com formatação brasileira (ex.: R$ 12.480);
+   - text mask com uma imagem real dentro das letras (pode ser gradiente/foto gerada em CSS, sem depender de imagem externa que possa quebrar).
+2. Termos que já existem: melhore a demo se ela hoje for só referência ou fraca, sem mudar nome, categoria nem explicação sem me avisar.
+3. Termos novos: adicione seguindo o passo a passo do `README.md` — linha no `levantamento-completo.md` na categoria certa (provavelmente Animações e transições ou Tipografia; justifique a escolha), objeto no `terms.json` na mesma ordem e no mesmo esquema dos outros (id, name, nicknamePt em português, category, difficulty, short, long, seenWhen, keywords de busca em português, demoType, promptExample, variations, notConfuseWith, related), demo em `src/Demo.jsx` e contagens atualizadas em `test/glossary.test.js`.
+4. Se usar algum termo que está nos pendentes (ex.: Stagger para cascade words), aplique-o de verdade e marque o item como Adicionado no `atualizacoes-pendentes.md`, com a data.
+5. Implemente com CSS e JavaScript do próprio projeto, sem biblioteca nova, salvo se for indispensável — nesse caso, me pergunte antes. Nada de copiar código ou visual de terceiros: recrie o comportamento de cada efeito do zero.
+6. Cuidados obrigatórios:
+   - respeitar `prefers-reduced-motion`: com ele ligado, mostrar o estado final sem animação;
+   - funcionar no celular: modal e demo em largura pequena, toque funcionando, sem rolagem horizontal;
+   - desempenho: animações leves, sem travar a página, pausar loop quando o modal fechar;
+   - acessibilidade: texto da demo legível por leitor de tela ou marcado como decorativo quando for só efeito, contraste suficiente;
+   - fechar o modal com X, clique fora e Esc continua funcionando em todas.
+7. Aproveite a mesma sessão para executar a instrução que já está no `atualizacoes-pendentes.md`: confirmar que todos os termos do site têm algum exemplo, de preferência visual e testável, e reportar a cobertura por tipo de demo.
+
+## Testes e entrega
+
+- Rode `npm test` e `npm run build` e corrija o que quebrar.
+- Teste na prática os 18 modais, incluindo em largura de celular, e confirme que cada animação roda, repete e fecha direito.
+- Me entregue um relatório curto: tabela final das 18 (termo, novo ou existente, tipo de demo), total de termos antes e depois, contagens por categoria que mudaram e a cobertura geral de exemplos do glossário.
+- Não faça commit, push nem deploy sem me perguntar antes.
+
+</details>
+
 ## Pendentes
 
 ### 10. Exaggeration
