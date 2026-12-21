@@ -1141,6 +1141,469 @@ Referências que eu já sei e que você deve conferir: Typewriter effect, Mask, 
 - [ ] `npm test` e `npm run build` passando
 - [ ] Status deste item mudado para Adicionado
 
+### 25. Audio waveform
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-15 (relatório diário das 12h)
+- **Categoria:** Ícones, emojis e mídia (`icones-emojis-e-midia`) — passaria de 18 para 19 termos
+- **Total do glossário:** passaria de 377 para 378 termos
+- **Apelido em português:** ondinhas do áudio
+- **Explicação:** É aquela fileira de barrinhas verticais de alturas diferentes que desenha o som: a mensagem de voz do WhatsApp, a faixa no SoundCloud, o áudio num editor. A altura de cada barrinha mostra o volume naquele trechinho — parte alta é som forte, parte baixinha é pausa ou sussurro. Conforme o áudio toca, as barrinhas já ouvidas mudam de cor, e dá para tocar num ponto das ondinhas para pular direto para aquele trecho.
+- **Por que vale adicionar:** É um desenho que aparece todo dia em mensagem de voz, podcast e player de música, e quem não sabe o nome descreve como "as ondinhas do áudio" ou "as barrinhas da mensagem de voz". Temos Audio player e Progress bar, mas nenhum dos dois é esse desenho do som que também funciona como progresso clicável: falta o termo para pedir esse visual numa frase só, em vez de explicar barrinha por barrinha.
+- **Não confundir com:** audio-player (o reprodutor inteiro, com play, tempo e controles; a waveform é só o desenho do som dentro dele), progress-bar (a barra lisa e genérica de progresso, que não desenha o som nem mostra onde estão as partes altas e baixas) e bar-chart (o gráfico de barras de dados, tipo vendas por mês; as barrinhas da waveform são o volume do som ao longo do tempo, não valores de um relatório).
+- **Palavras-chave de busca:** ondinhas do áudio, barrinhas da mensagem de voz, desenho do som, waveform do whatsapp, pular no áudio clicando, onda sonora do player.
+- **Ideia de demo no modal:** uma mensagem de voz de mentirinha com botão de play: as barrinhas vão acendendo em azul conforme o "áudio" avança e o tempo anda junto; clicando numa barrinha, o progresso pula para aquele trecho. Um botão alterna o desenho entre voz (pausas e picos) e música (barrinhas mais cheias) para ver como a forma muda.
+- **Como pedir num prompt:** "Use uma audio waveform na mensagem de voz: barrinhas verticais de alturas variadas desenhando o som, com a parte já ouvida em azul e clique numa barrinha para pular para aquele trecho."
+
+**Linha para o `levantamento-completo.md`** (na seção Ícones, emojis e mídia):
+
+```markdown
+- **Audio waveform** — são as ondinhas/barrinhas de alturas diferentes que desenham o som, tipo a mensagem de voz do WhatsApp, e acendem conforme o áudio toca. *Busca:* ondinhas do áudio, barrinhas da mensagem de voz, desenho do som, waveform do whatsapp, pular no áudio clicando, onda sonora do player.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "audio-waveform",
+  "name": "Audio waveform",
+  "nicknamePt": "ondinhas do áudio",
+  "category": "icones-emojis-e-midia",
+  "difficulty": "basico",
+  "short": "São as ondinhas/barrinhas de alturas diferentes que desenham o som, tipo a mensagem de voz do WhatsApp.",
+  "long": "É aquela fileira de barrinhas verticais de alturas diferentes que desenha o som: a mensagem de voz do WhatsApp, a faixa no SoundCloud, o áudio num editor. A altura de cada barrinha mostra o volume naquele trechinho — parte alta é som forte, parte baixinha é pausa ou sussurro. Conforme o áudio toca, as barrinhas já ouvidas mudam de cor, e dá para tocar num ponto das ondinhas para pular direto para aquele trecho.",
+  "seenWhen": [
+    "mensagens de voz no WhatsApp e no Telegram",
+    "players de música e podcast",
+    "editores de áudio e vídeo"
+  ],
+  "keywords": [
+    "ondinhas do áudio",
+    "barrinhas da mensagem de voz",
+    "desenho do som",
+    "waveform do whatsapp",
+    "pular no áudio clicando",
+    "onda sonora do player"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use uma audio waveform na mensagem de voz: barrinhas verticais de alturas variadas desenhando o som, com a parte já ouvida em azul e clique numa barrinha para pular para aquele trecho.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "audio-player",
+      "difference": "É o reprodutor inteiro, com play, tempo e controles; a waveform é só o desenho do som dentro dele."
+    },
+    {
+      "id": "progress-bar",
+      "difference": "É a barra lisa e genérica de progresso; não desenha o som nem mostra as partes altas e baixas."
+    },
+    {
+      "id": "bar-chart",
+      "difference": "É o gráfico de barras de dados, tipo vendas por mês; as barrinhas da waveform são o volume do som no tempo."
+    }
+  ],
+  "related": [
+    "audio-player",
+    "progress-bar",
+    "play-button"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (378 termos; Ícones, emojis e mídia: 19)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 19
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 378
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 26. Saturation
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-16 (relatório diário das 12h)
+- **Categoria:** Cores (`cores`) — passaria de 20 para 21 termos
+- **Total do glossário:** passaria de 378 para 379 termos
+- **Apelido em português:** cor viva ou apagada
+- **Explicação:** É aquela diferença entre uma cor "viva", que salta da tela, e a mesma cor "apagada" ou acinzentada: o vermelho vivo de um botão de alerta contra um vermelho lavado, quase cinza. A saturação é o quanto a cor é intensa/pura — saturação alta é cor vibrante; saturação baixa mistura cinza e a cor fica morta, até virar preto e branco no zero. É o ajuste que a pessoa faz no editor de foto quando diz que a imagem está "sem vida" ou "colorida demais".
+- **Por que vale adicionar:** É um dos ajustes de cor mais pedidos em prompts ("deixa essa cor menos vibrante", "o fundo está apagado demais") e quem não sabe o nome descreve como "cor morta", "cor lavada" ou "cor que grita". Temos Tint (clarear com branco), Shade (escurecer com preto) e Opacity / transparency, mas nenhum deles é a intensidade da cor: falta justamente o termo para pedir esse ajuste numa frase só, sem confundir com clarear, escurecer ou deixar transparente.
+- **Não confundir com:** tint (a cor clareada com branco; dá para clarear sem deixar a cor acinzentada), shade (a cor escurecida com preto) e opacity-transparency (o quanto o elemento é transparente e deixa ver o fundo; cor pouco saturada continua opaca, só fica acinzentada).
+- **Palavras-chave de busca:** cor apagada, cor viva, cor lavada, cor acinzentada, cor vibrante demais, deixar a cor menos intensa.
+- **Ideia de demo no modal:** um cartão ou foto de mentirinha (gradiente/cena em CSS) com um controle deslizante de saturação de 0 a 100%: arrastando, as cores vão do preto e branco ao vibrante em tempo real, com o valor em % ao lado. Botões rápidos "apagada / normal / vibrante" para comparar os três estados sem arrastar.
+- **Como pedir num prompt:** "Diminua a saturation das cores de fundo para uns 40%: quero o visual mais apagado e elegante, sem deixar transparente nem clarear com branco; só a cor principal fica vibrante."
+
+**Linha para o `levantamento-completo.md`** (na seção Cores):
+
+```markdown
+- **Saturation** — é o quanto a cor é viva ou apagada/acinzentada, do preto e branco ao vibrante. *Busca:* cor apagada, cor viva, cor lavada, cor acinzentada, cor vibrante demais, deixar a cor menos intensa.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "saturation",
+  "name": "Saturation",
+  "nicknamePt": "cor viva ou apagada",
+  "category": "cores",
+  "difficulty": "basico",
+  "short": "É o quanto a cor é viva ou apagada/acinzentada, do preto e branco ao vibrante.",
+  "long": "É aquela diferença entre uma cor viva, que salta da tela, e a mesma cor apagada ou acinzentada: o vermelho vivo de um botão de alerta contra um vermelho lavado, quase cinza. A saturação é o quanto a cor é intensa/pura — saturação alta é cor vibrante; saturação baixa mistura cinza e a cor fica morta, até virar preto e branco no zero. É o ajuste que a pessoa faz no editor de foto quando diz que a imagem está sem vida ou colorida demais.",
+  "seenWhen": [
+    "edição de fotos e filtros de imagem",
+    "fundos apagados com um botão vibrante",
+    "temas e paletas de apps"
+  ],
+  "keywords": [
+    "cor apagada",
+    "cor viva",
+    "cor lavada",
+    "cor acinzentada",
+    "cor vibrante demais",
+    "deixar a cor menos intensa"
+  ],
+  "demoType": "playground",
+  "promptExample": "Diminua a saturation das cores de fundo para uns 40%: quero o visual mais apagado e elegante, sem deixar transparente nem clarear com branco; só a cor principal fica vibrante.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "tint",
+      "difference": "É a cor clareada com branco; dá para clarear sem deixar a cor acinzentada."
+    },
+    {
+      "id": "shade",
+      "difference": "É a cor escurecida com preto."
+    },
+    {
+      "id": "opacity-transparency",
+      "difference": "É o quanto o elemento é transparente e deixa ver o fundo; cor pouco saturada continua opaca, só fica acinzentada."
+    }
+  ],
+  "related": [
+    "tint",
+    "shade",
+    "monochrome",
+    "color-palette"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (379 termos; Cores: 21)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 21
+- [ ] Demo em `src/Demo.jsx` (playground)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 379
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 27. Kebab menu
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-17 (relatório diário das 12h)
+- **Categoria:** Navegação (`navegacao`) — passaria de 17 para 18 termos
+- **Total do glossário:** passaria de 379 para 380 termos
+- **Apelido em português:** menu dos três pontinhos
+- **Explicação:** É aquele botãozinho com três pontinhos verticais (⋮) no canto de um card, post ou linha de lista que, ao tocar, abre uma listinha de ações secundárias — editar, compartilhar, denunciar, excluir. Ele guarda o que não cabe ou não merece um botão próprio na tela, para o card ficar limpo. A versão com os pontinhos na horizontal (⋯) tem outro nome: meatball menu.
+- **Por que vale adicionar:** É um dos elementos mais vistos em apps e sites — está em praticamente todo post, card e tabela — e quase ninguém sabe o nome: a pessoa descreve como "os três pontinhos" e a IA pode entregar qualquer coisa. Temos Hamburger menu (☰, abre a navegação principal), Dropdown menu (a listinha que abre) e Icon button (botão só de ícone, genérico), mas nenhum nomeia esse botão específico das ações escondidas de um item. Com o termo, dá para pedir em uma frase onde ele fica e o que ele abre.
+- **Não confundir com:** hamburger-menu (os três risquinhos ☰ que abrem a navegação principal do site/app, não as ações de um item), dropdown-menu (a listinha que aparece ao clicar — o kebab menu é o botão de pontinhos que abre essa lista) e context-menu (o menu que abre com o botão direito do mouse ou toque longo, sem botão visível).
+- **Palavras-chave de busca:** três pontinhos, menu de três pontos, pontinhos no canto do card, ações escondidas, editar compartilhar excluir, menu de opções do item.
+- **Ideia de demo no modal:** um card de post de mentirinha com o ⋮ no canto superior direito: ao clicar, abre a listinha com Editar, Compartilhar e Excluir (este em vermelho), e clicar fora ou apertar Esc fecha. Um botão de alternância "vertical ⋮ / horizontal ⋯" para mostrar a diferença entre kebab menu e meatball menu no mesmo card.
+- **Como pedir num prompt:** "Coloque um kebab menu (⋮) no canto superior direito de cada card, abrindo as ações secundárias Editar, Compartilhar e Excluir; as ações principais continuam visíveis no card."
+
+**Linha para o `levantamento-completo.md`** (na seção Navegação):
+
+```markdown
+- **Kebab menu** — é o botão dos três pontinhos verticais (⋮) no canto do card que abre as ações secundárias (editar, compartilhar, excluir). *Busca:* três pontinhos, menu de três pontos, pontinhos no canto do card, ações escondidas, editar compartilhar excluir, menu de opções do item.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "kebab-menu",
+  "name": "Kebab menu",
+  "nicknamePt": "menu dos três pontinhos",
+  "category": "navegacao",
+  "difficulty": "basico",
+  "short": "É o botão dos três pontinhos verticais (⋮) no canto do card que abre as ações secundárias.",
+  "long": "É aquele botãozinho com três pontinhos verticais (⋮) no canto de um card, post ou linha de lista que, ao tocar, abre uma listinha de ações secundárias — editar, compartilhar, denunciar, excluir. Ele guarda o que não cabe ou não merece um botão próprio na tela, para o card ficar limpo. A versão com os pontinhos na horizontal (⋯) tem outro nome: meatball menu.",
+  "seenWhen": [
+    "posts e cards de redes sociais",
+    "linhas de listas e tabelas",
+    "apps de música e de arquivos"
+  ],
+  "keywords": [
+    "três pontinhos",
+    "menu de três pontos",
+    "pontinhos no canto do card",
+    "ações escondidas",
+    "editar compartilhar excluir",
+    "menu de opções do item"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Coloque um kebab menu (⋮) no canto superior direito de cada card, abrindo as ações secundárias Editar, Compartilhar e Excluir; as ações principais continuam visíveis no card.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "hamburger-menu",
+      "difference": "São os três risquinhos ☰ que abrem a navegação principal do site/app, não as ações de um item."
+    },
+    {
+      "id": "dropdown-menu",
+      "difference": "É a listinha que aparece ao clicar; o kebab menu é o botão de pontinhos que abre essa lista."
+    },
+    {
+      "id": "context-menu",
+      "difference": "É o menu que abre com o botão direito do mouse ou toque longo, sem botão visível."
+    }
+  ],
+  "related": [
+    "dropdown-menu",
+    "hamburger-menu",
+    "icon-button"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (380 termos; Navegação: 18)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 18
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 380
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 28. Coach marks
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-18 (relatório diário das 12h)
+- **Categoria:** Feedback, estados e overlays (`feedback-estados-e-overlays`) — passaria de 22 para 23 termos
+- **Total do glossário:** passaria de 380 para 381 termos
+- **Apelido em português:** tourzinho com destaque na tela
+- **Explicação:** É aquela sequência de dicas que aparece na primeira vez que você abre um app ou uma função nova: a tela escurece, só um botão fica aceso/recortado no meio do escuro e um balãozinho ao lado explica "toque aqui para criar", com botões de "Próximo" e "Pular". A cada passo, o destaque pula para outro elemento da tela real, ensinando onde cada coisa fica sem tirar você da página.
+- **Por que vale adicionar:** Quase todo app usa isso para ensinar o básico, mas quem está montando um site descreve como "um tutorialzinho por cima da tela" — e a IA pode entregar telas de boas-vindas (onboarding) ou balõezinhos soltos (tooltip), que são outra coisa. Temos Onboarding, Tooltip, Popover e Backdrop / overlay, mas nenhum nomeia esse tour guiado passo a passo sobre a própria tela. Com o termo, dá para pedir o comportamento inteiro numa frase: escurecer, destacar um elemento por vez e avançar com "Próximo/Pular".
+- **Não confundir com:** onboarding (as telas iniciais de boas-vindas, separadas do app — os coach marks acontecem por cima da tela real, apontando para os botões de verdade), tooltip (o balãozinho que explica um ícone ao passar o mouse, sem escurecer a tela nem ter sequência de passos), popover (a caixinha que o próprio usuário abre ao clicar num elemento, sem tour guiado) e spotlight-effect (o foco de luz decorativo que segue o mouse sobre um card/fundo, sem texto ensinando nada).
+- **Palavras-chave de busca:** tour guiado, dicas na primeira vez, tela escurece e destaca botão, tutorial por cima da tela, próximo e pular, ensinar onde fica o botão.
+- **Ideia de demo no modal:** uma telinha de app de mentirinha (barra superior, botão de criar, menu inferior) com um botão "Ver o tour": ao clicar, a tela escurece, o primeiro elemento fica destacado com um recorte de luz e um balãozinho explica o passo, com "Pular" e "Próximo (1 de 3)"; cada "Próximo" move o destaque para o elemento seguinte e o último passo fecha com "Entendi". Funciona com toque, mouse e teclado (Esc pula o tour).
+- **Como pedir num prompt:** "Na primeira visita, mostre coach marks: escureça a tela, destaque um elemento por vez com um balãozinho explicando o passo e botões de Próximo e Pular, em no máximo 3 passos."
+
+**Linha para o `levantamento-completo.md`** (na seção Feedback, estados e overlays):
+
+```markdown
+- **Coach marks** — é o tourzinho de dicas que escurece a tela e destaca um botão por vez, com balãozinho explicando e botões de Próximo/Pular. *Busca:* tour guiado, dicas na primeira vez, tela escurece e destaca botão, tutorial por cima da tela, próximo e pular, ensinar onde fica o botão.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "coach-marks",
+  "name": "Coach marks",
+  "nicknamePt": "tourzinho com destaque na tela",
+  "category": "feedback-estados-e-overlays",
+  "difficulty": "basico",
+  "short": "É o tourzinho de dicas que escurece a tela e destaca um botão por vez, com balãozinho explicando e botões de Próximo/Pular.",
+  "long": "É aquela sequência de dicas que aparece na primeira vez que você abre um app ou uma função nova: a tela escurece, só um botão fica aceso/recortado no meio do escuro e um balãozinho ao lado explica \"toque aqui para criar\", com botões de \"Próximo\" e \"Pular\". A cada passo, o destaque pula para outro elemento da tela real, ensinando onde cada coisa fica sem tirar você da página.",
+  "seenWhen": [
+    "primeira abertura de um app",
+    "função nova lançada num site ou app",
+    "primeira visita a um painel ou dashboard"
+  ],
+  "keywords": [
+    "tour guiado",
+    "dicas na primeira vez",
+    "tela escurece e destaca botão",
+    "tutorial por cima da tela",
+    "próximo e pular",
+    "ensinar onde fica o botão"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Na primeira visita, mostre coach marks: escureça a tela, destaque um elemento por vez com um balãozinho explicando o passo e botões de Próximo e Pular, em no máximo 3 passos.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "onboarding",
+      "difference": "São as telas iniciais de boas-vindas, separadas do app; os coach marks acontecem por cima da tela real, apontando para os botões de verdade."
+    },
+    {
+      "id": "tooltip",
+      "difference": "É o balãozinho que explica um ícone ao passar o mouse, sem escurecer a tela nem ter sequência de passos."
+    },
+    {
+      "id": "popover",
+      "difference": "É a caixinha que o próprio usuário abre ao clicar num elemento, sem tour guiado."
+    },
+    {
+      "id": "spotlight-effect",
+      "difference": "É o foco de luz decorativo que segue o mouse sobre um card/fundo, sem texto ensinando nada."
+    }
+  ],
+  "related": [
+    "onboarding",
+    "tooltip",
+    "backdrop-overlay"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (381 termos; Feedback, estados e overlays: 23)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 23
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 381
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 29. Kerning
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-19 (relatório diário das 12h)
+- **Categoria:** Tipografia (`tipografia`) — passaria de 18 para 19 termos
+- **Total do glossário:** passaria de 381 para 382 termos
+- **Apelido em português:** ajuste entre pares de letras
+- **Explicação:** É aquele ajuste fino do espaço entre pares específicos de letras — tipo o "A" e o "V" de "AVISO", ou o "T" e o "o" de "Título" — para elas ficarem visualmente juntinhas e equilibradas, sem um buraco estranho entre elas. Não é afastar todas as letras por igual: é corrigir só os pares que, pelo formato, parecem afastados ou apertados demais.
+- **Por que vale adicionar:** É o detalhe que faz um título ou logo parecer profissional sem a pessoa saber dizer por quê. Temos Letter spacing (o espaçamento geral entre todas as letras), mas não esse ajuste par a par. Com o nome, dá para pedir "confere o kerning do título" em vez de descrever "aquelas letras com um vão esquisito no meio da palavra".
+- **Não confundir com:** letter-spacing (o afastamento igual aplicado a todas as letras do texto, como em rótulos em maiúsculas) e line-height (o espaço entre as linhas, na vertical — o kerning é entre letras vizinhas, na horizontal).
+- **Palavras-chave de busca:** espaço entre duas letras, letras com vão estranho, AV juntinho, ajuste entre pares de letras, título com buraco entre letras.
+- **Ideia de demo no modal:** a palavra "AVISO" bem grande, com um controle para ligar/desligar o kerning (ou arrastar a intensidade): sem ajuste, aparece o vão entre o A e o V; com ajuste, as letras se encaixam. Mostrar também "Título" e "Wave" como exemplos de pares que pedem correção.
+- **Como pedir num prompt:** "Cuide do kerning nos títulos grandes: ajuste o espaço entre pares como A/V e T/o para não ficar vão estranho entre as letras."
+
+**Linha para o `levantamento-completo.md`** (na seção Tipografia):
+
+```markdown
+- **Kerning** — é o ajuste fino do espaço entre pares específicos de letras (tipo A/V), para não ficar vão estranho na palavra. *Busca:* espaço entre duas letras, letras com vão estranho, AV juntinho, ajuste entre pares de letras, título com buraco entre letras.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "kerning",
+  "name": "Kerning",
+  "nicknamePt": "ajuste entre pares de letras",
+  "category": "tipografia",
+  "difficulty": "intermediario",
+  "short": "É o ajuste fino do espaço entre pares específicos de letras, para não ficar vão estranho na palavra.",
+  "long": "É aquele ajuste fino do espaço entre pares específicos de letras — tipo o A e o V de AVISO, ou o T e o o de Título — para elas ficarem visualmente juntinhas e equilibradas, sem um buraco estranho entre elas. Não é afastar todas as letras por igual: é corrigir só os pares que, pelo formato, parecem afastados ou apertados demais.",
+  "seenWhen": [
+    "títulos grandes de sites e capas",
+    "logos e nomes de marcas",
+    "cartazes e chamadas com letras grandes"
+  ],
+  "keywords": [
+    "espaço entre duas letras",
+    "letras com vão estranho",
+    "AV juntinho",
+    "ajuste entre pares de letras",
+    "título com buraco entre letras"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Cuide do kerning nos títulos grandes: ajuste o espaço entre pares como A/V e T/o para não ficar vão estranho entre as letras.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "letter-spacing",
+      "difference": "É o afastamento igual aplicado a todas as letras do texto."
+    },
+    {
+      "id": "line-height",
+      "difference": "É o espaço entre as linhas, na vertical; o kerning é entre letras vizinhas."
+    }
+  ],
+  "related": [
+    "letter-spacing",
+    "display-font",
+    "type-scale"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (382 termos; Tipografia: 19)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 19
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 382
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
+### 30. Before/after slider
+
+- **Status:** Pendente
+- **Sugerido em:** 2026-12-20 (relatório diário das 12h)
+- **Categoria:** Interações e gestos (`interacoes-e-gestos`) — passaria de 15 para 16 termos
+- **Total do glossário:** passaria de 382 para 383 termos
+- **Apelido em português:** controle antes e depois
+- **Explicação:** É aquela foto com uma linha no meio e uma alça redonda para arrastar: de um lado aparece o "antes" e do outro o "depois" da mesma imagem. Arrastando a alça para a esquerda ou para a direita, você revela mais de uma versão ou da outra, no mesmo lugar — tipo quarto antes e depois da reforma, foto com e sem filtro, ou clareamento dental.
+- **Por que vale adicionar:** Todo mundo reconhece na hora, mas quase ninguém sabe o nome — a descrição típica é "aquele negócio que arrasta pra ver o antes e depois". Temos Range slider (arrastar para escolher um valor) e Carousel / slider (fotos que passam para o lado), mas nenhum dos dois compara duas versões da mesma imagem sobrepostas. Além disso, rende uma das demos mais gostosas de testar no modal: é só arrastar a alça e ver a foto mudar.
+- **Não confundir com:** range-slider (a barrinha para arrastar e escolher um valor, como preço ou volume — não revela imagem nenhuma) e carousel-slider (várias fotos passando para o lado, uma de cada vez — aqui são duas versões da mesma foto, ao mesmo tempo).
+- **Palavras-chave de busca:** antes e depois arrastando, comparar duas fotos, linha que arrasta na foto, revelar foto arrastando, comparador de imagens.
+- **Ideia de demo no modal:** a mesma cena em duas versões sobrepostas (por exemplo, uma paisagem cinza e sem graça de um lado e a mesma paisagem colorida e viva do outro, desenhada em CSS), com alça central arrastável no mouse e no toque, rótulos "Antes" e "Depois" nos cantos e suporte às setas do teclado para acessibilidade.
+- **Como pedir num prompt:** "Use um before/after slider na seção de resultados: duas versões da mesma foto sobrepostas, com uma alça central arrastável que revela o antes de um lado e o depois do outro, com os rótulos visíveis nos cantos."
+
+**Linha para o `levantamento-completo.md`** (na seção Interações e gestos):
+
+```markdown
+- **Before/after slider** — é a foto com alça arrastável no meio que revela o antes de um lado e o depois do outro. *Busca:* antes e depois arrastando, comparar duas fotos, linha que arrasta na foto, revelar foto arrastando, comparador de imagens.
+```
+
+**Objeto pronto para o `terms.json`** (na mesma posição do levantamento):
+
+```json
+{
+  "id": "before-after-slider",
+  "name": "Before/after slider",
+  "nicknamePt": "controle antes e depois",
+  "category": "interacoes-e-gestos",
+  "difficulty": "basico",
+  "short": "É a foto com uma alça arrastável no meio que revela o antes de um lado e o depois do outro.",
+  "long": "É aquela foto com uma linha no meio e uma alça redonda para arrastar: de um lado aparece o antes e do outro o depois da mesma imagem. Arrastando a alça para a esquerda ou para a direita, você revela mais de uma versão ou da outra, no mesmo lugar — tipo quarto antes e depois da reforma, foto com e sem filtro, ou clareamento dental.",
+  "seenWhen": [
+    "antes e depois de reforma, maquiagem e estética",
+    "foto com e sem filtro ou edição",
+    "portfólios e páginas de resultados"
+  ],
+  "keywords": [
+    "antes e depois arrastando",
+    "comparar duas fotos",
+    "linha que arrasta na foto",
+    "revelar foto arrastando",
+    "comparador de imagens"
+  ],
+  "demoType": "interactive",
+  "promptExample": "Use um before/after slider na seção de resultados: duas versões da mesma foto sobrepostas, com uma alça central arrastável que revela o antes de um lado e o depois do outro, com os rótulos visíveis nos cantos.",
+  "variations": [],
+  "notConfuseWith": [
+    {
+      "id": "range-slider",
+      "difference": "É a barrinha para arrastar e escolher um valor, como preço ou volume; não revela imagem nenhuma."
+    },
+    {
+      "id": "carousel-slider",
+      "difference": "São várias fotos passando para o lado, uma de cada vez; aqui são duas versões da mesma foto, ao mesmo tempo."
+    }
+  ],
+  "related": [
+    "drag-and-drop",
+    "swipe",
+    "image-gallery"
+  ]
+}
+```
+
+**Checklist ao adicionar:**
+
+- [ ] Linha no `levantamento-completo.md` e totais atualizados (383 termos; Interações e gestos: 16)
+- [ ] Objeto no `terms.json` e `termCount` da categoria atualizado para 16
+- [ ] Demo em `src/Demo.jsx` (interactive)
+- [ ] Contagens em `test/glossary.test.js` atualizadas para 383
+- [ ] `npm test` e `npm run build` passando
+- [ ] Status deste item mudado para Adicionado
+
 ## Adicionados
 
 ### 1. Floating label
